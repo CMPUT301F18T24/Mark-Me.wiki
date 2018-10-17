@@ -1,0 +1,22 @@
+Admin Decisions:
+TravisCI - Continuous integration.
+Github - Push to one repository.
+Weekly scrum meetings during the Wednesday labs.
+
+Specific user requirements:
+
+New driving decision designs:
+Minimum load times.
+
+Design decisions:
+Compress images before uploading into the server.
+Minimal load time, (Cache everything).
+
+Design questions:
+Task basics > Is a "Task" a "Problem".
+User Profile > What does it mean by a username is "visible.
+How do you define consistency? Taking the same photos, same time intervals.
+What is a sysadmin? What sysadmin do?
+
+Comments:
+The problem hints at some sort of "server" component, but does not explain what the server does. Does it store all data?
