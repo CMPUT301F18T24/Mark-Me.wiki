@@ -2,6 +2,7 @@ Admin Decisions:
 TravisCI - Continuous integration.
 Github - Push to one repository.
 Weekly scrum meetings during the Wednesday labs.
+Code will follow the coding standard as outlined in the labs.
 
 Specific user requirements:
 
