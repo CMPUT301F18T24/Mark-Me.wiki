@@ -6,10 +6,7 @@ Code will follow the coding standard as outlined in the labs.
 
 Specific user requirements:
 
-New driving decision designs:
-Minimum load times.
-
-Design decisions:
+New driving design decisions:
 Compress images before uploading into the server.
 Minimal load time, (Cache everything).
 
