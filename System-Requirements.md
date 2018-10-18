@@ -32,14 +32,14 @@ To make it easier to understand the system, I created a concrete representation 
 
 ## Problems
 ### Task basics (ie. problems)
-# Problems include the following information: Title, date started and brief description
+* Problems include the following information: Title, date started and brief description
   1. Titles have a maximum length of 30 characters.
   2. Descriptions have a maximum length of 300 characters.
-# Patients can view a list of their problems.
+* Patients can view a list of their problems.
   1. Each list item will have a title, date and number of records.
-# Patients can edit the details associated with a problem
-# Patients can delete problems.
-# Patients can add records to a problem. (See records.)
+* Patients can edit the details associated with a problem
+* Patients can delete problems.
+* Patients can add records to a problem. (See records.)
 
 Note: I interpreted the requirements here as only relevant to the a problem, not the records.
 
@@ -62,19 +62,16 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
 
 **Quest**: The US 02.05.01 suggests that title is optional. Perhaps it would be best to ask which fields are mandatory? Additionally, it is not clearly stated that the description is optional,
 
-### Geo-location and Maps
-# Patients can specify a geo-location for each record, found using a map.
-# Patients and care providers can view any location for a record, on a map.
-# Patients and care providers can see a map containing all records for a patient. (If that record has a location specified to it.)
+#### Geo-location and Maps
+* Patients can specify a geo-location for each record, found using a map.
+* Patients and care providers can view any location for a record, on a map.
+* Patients and care providers can see a map containing all records for a patient. (If that record has a location specified to it.)
 
 ## Photos
 ### Photographs
-# Patients can (optionally) attach one or more photos to a record as further viewable details.
-# Only a maximum of 10 photos can be attached to a record.
-# Patients and care providers can view any photographs attached to a record.
-
-## Comments
-...
+* Patients can (optionally) attach one or more photos to a record as further viewable details.
+* Only a maximum of 10 photos can be attached to a record.
+* Patients and care providers can view any photographs attached to a record.
 
 # System Performance Requirements
 ### Photos
