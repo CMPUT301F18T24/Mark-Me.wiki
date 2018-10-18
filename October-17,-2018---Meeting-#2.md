@@ -3,6 +3,7 @@ TravisCI - Continuous integration.
 Github - Push to one repository.
 Weekly scrum meetings during the Wednesday labs.
 **Code will follow the coding standard as outlined in the labs.**
+**Code will be reviewed by at least one other person before being merged into the main branch.**
 
 New driving design decisions:
 Compress images before uploading into the server.
@@ -30,3 +31,4 @@ Yes, it stores some data on the cloud.
 
 TA meeting:
 Riskier -> Core functionality is done first, any experimentation with the core functionality.
+The 
