@@ -5,6 +5,13 @@ User functional requirements consists of functionality that the user will (almos
 To make it easier to understand the system, I created a concrete representation of some objects and how they will interact with each other. The requirements are organized per what that object will perform.
 
 # User Functional Requirements
+## Patient
+### User Profile
+* Each patient has one user profile.
+* Each profile has a **unique user ID** (of at least 8 characters) and contact information consisting of an **email address** and a **phone number**.
+* Each patient can edit their own profile.
+* The contact information corresponding to a username should be retrievable by patients or care providers. Note: This is only applicable whenever we list usernames. ie. We do not have to design an address book.
+
 ## Care Provider
 ### Care Provider
 * Keep track of a list of patients.
@@ -16,13 +23,6 @@ To make it easier to understand the system, I created a concrete representation 
 * Keep track of a list of patients they are assigned to.
 **Quest**: What does assigned to  mean in this context?
 
-## Patient
-### User Profile
-* Each patient has one user profile.
-* Each profile has a **unique user ID** (of at least 8 characters) and contact information consisting of an **email address** and a **phone number**.
-* Each patient can edit their own profile.
-* The contact information corresponding to a username should be retrievable by patients or care providers. Note: This is only applicable whenever we list usernames. ie. We do not have to design an address book.
-
 ## Human body
 ### Body locations
 * Patient can upload front and back photos for the body representation.
@@ -32,7 +32,16 @@ To make it easier to understand the system, I created a concrete representation 
 
 ## Problems
 ### Task basics (ie. problems)
-...
+# Problems include the following information: Title, date started and brief description
+  1. Titles have a maximum length of 30 characters.
+  2. Descriptions have a maximum length of 300 characters.
+# Patients can view a list of their problems.
+  1. Each list item will have a title, date and number of records.
+# Patients can edit the details associated with a problem
+# Patients can delete problems.
+# Patients can add records to a problem. (See records.)
+
+Note: I interpreted the requirements here as only relevant to the a problem, not the records.
 
 ### Searching
 * Users can specify a set of keywords to search for all **problems** or **records** that:
@@ -43,24 +52,33 @@ To make it easier to understand the system, I created a concrete representation 
 
 ## Records
 ### Record Details
-* Patient can add records.
+* Patient can add records to problems.
+* Patients can record all 
 * Patient and care provider can view all information for a record.
 * Care provider can add a new comment to the problem.
-* Records will include the following information: Title, description, time-stamp and optional photo, geo-location, body location, title? and comment
+* Records will include the following information: Title, time-stamp and optional description, photo, geo-location, body location, and comment.
+* Slideshow mode for records with photos which can be browsed by clicking. This slideshow mode will effectively "animate" the changes of a problem to a doctor.
+* The application should "remind" the user to consistently take photos.
+
+**Quest**: The US 02.05.01 suggests that title is optional. Perhaps it would be best to ask which fields are mandatory? Additionally, it is not clearly stated that the description is optional,
 
 ### Geo-location and Maps
-...
+# Patients can specify a geo-location for each record, found using a map.
+# Patients and care providers can view any location for a record, on a map.
+# Patients and care providers can see a map containing all records for a patient. (If that record has a location specified to it.)
 
 ## Photos
 ### Photographs
-...
+# Patients can (optionally) attach one or more photos to a record as further viewable details.
+# Only a maximum of 10 photos can be attached to a record.
+# Patients and care providers can view any photographs attached to a record.
 
 ## Comments
 ...
 
 # System Performance Requirements
 ### Photos
-* Each photo must have a max size of 48KB when stored in the cloud.
+* Each photo must have a max size of 64KB when stored in the cloud.
 **Quest**: It is undecided whether this will be accomplished through, compression, scaling, cropping or a combination of above.
 
 ### Server (cloud) integration
@@ -75,17 +93,5 @@ To make it easier to understand the system, I created a concrete representation 
 # WOW!...factor.
 * Encryption
 * Search has an auto-correct/auto-fill feature. Possibly based off recent searches.
-
-Ignore this, also do not delete. ->
-2. Notify the user to take consistent photos.
-3. Slideshow mode:
-* "Animate" changes of problem to a doctor.
-* Browse by clicking.
-3. Record a brief title and description for the first photo.
-4. Must have a time-stamp.
-5. Remember to take photos (notification), at a time set by a user.
-6. Keep notes on medical issues.
-7. View photos/notes personally, or show to a physician, they must be sorted chronologically.
-8. Photos/Notes must be mapped to a location
-9. Location must be indicated by clicking on a paper-doll-like.
-10. Record GPS location (optionally).
+* When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
+* When taking photos, a light sensor will detect the lighting conditions to ensure an optimal photo is taken. (Or we could encourage the usage of flash.)
