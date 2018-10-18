@@ -91,6 +91,7 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
 * Changes should synchronize to online database when the patient is online.
 
 ### Minimum requirements?
+...
 
 # WOW!...and also normal...factors.
 * Encryption
