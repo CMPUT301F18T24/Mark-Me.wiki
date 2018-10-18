@@ -58,9 +58,13 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
 * Care provider can add a new comment to the problem.
 * Records will include the following information: Title, time-stamp and optional description, photo, geo-location, body location, and comment.
 * Slideshow mode for records with photos which can be browsed by clicking. This slideshow mode will effectively "animate" the changes of a problem to a doctor.
-* The application should "remind" the user to consistently take photos.
 
 **Quest**: The US 02.05.01 suggests that title is optional. Perhaps it would be best to ask which fields are mandatory? Additionally, it is not clearly stated that the description is optional,
+
+### Consistency
+* The application should "remind" the user to consistently take photos.
+* The reminder should be general to all problems.
+* The patient should be able to specify the frequency of this reminder.
 
 #### Geo-location and Maps
 * Patients can specify a geo-location for each record, found using a map.
@@ -72,6 +76,7 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
 * Patients can (optionally) attach one or more photos to a record as further viewable details.
 * Only a maximum of 10 photos can be attached to a record.
 * Patients and care providers can view any photographs attached to a record.
+* Photos will be taken using the live camera.
 
 # System Performance Requirements
 ### Photos
@@ -87,8 +92,10 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
 
 ### Minimum requirements?
 
-# WOW!...factor.
+# WOW!...and also normal...factors.
 * Encryption
 * Search has an auto-correct/auto-fill feature. Possibly based off recent searches.
 * When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
 * When taking photos, a light sensor will detect the lighting conditions to ensure an optimal photo is taken. (Or we could encourage the usage of flash.)
+* For a record, allow for the attachment of photos through the gallery.
+* For the notifications, there should be a custom reminder per problem, that is adjustable per problem.
