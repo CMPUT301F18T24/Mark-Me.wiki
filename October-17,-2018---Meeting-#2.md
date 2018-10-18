@@ -12,6 +12,11 @@ Minimal load time, (Cache everything).
 
 Design questions:
 Task basics > Is a "Task" a "Problem".
+
+Problem is definitely an ailment.
+Records map to problems.
+Task basics > is related to a problem.
+
 User Profile > What does it mean by a username is "visible.
 How do you define consistency? Taking the same photos, same time intervals.
 What is a sysadmin? What sysadmin do?
