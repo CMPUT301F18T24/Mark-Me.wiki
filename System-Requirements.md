@@ -1,5 +1,7 @@
 User functional requirements consists of functionality that the user will (almost) directly interact with. System performance requirements consists of any back-end functionality that the system must perform.
 
+![Help!](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/301SystemHierarchy.png)
+
 To make it easier to understand the system, I created a concrete representation of some objects and how they will interact with each other. The requirements are organized per what that object will perform.
 
 # User Functional Requirements
@@ -12,7 +14,7 @@ To make it easier to understand the system, I created a concrete representation 
 
 ### Patient Assigned
 * Keep track of a list of patients they are assigned to.
-Quest What does assigned to  mean in this context?
+**Quest**: What does assigned to  mean in this context?
 
 ## Patient
 ### User Profile
@@ -26,7 +28,7 @@ Quest What does assigned to  mean in this context?
 * Patient can upload front and back photos for the body representation.
 * Body locations reference a body-location photo and a point location on the photo.
 * When patient views body location, there should be a clear indicator of a point on a body-location picture.
-* Patient will save at least 2 body location pictures. Note: What happens if you have more than two body pictures?
+* Patient will save at least 2 body location pictures. **Quest**: What happens if you have more than two body pictures?
 
 ## Problems
 ### Task basics (ie. problems)
@@ -37,7 +39,7 @@ Quest What does assigned to  mean in this context?
    1. Contain all keywords or,
    2. Are "near" a particular geo-location or,
    3. Are "near" a particular body location.
-Quest: We need to define, what is "near".
+**Quest**: We need to define, what is "near".
 
 ## Records
 ### Record Details
@@ -59,7 +61,7 @@ Quest: We need to define, what is "near".
 # System Performance Requirements
 ### Photos
 * Each photo must have a max size of 48KB when stored in the cloud.
-Quest: It is undecided whether this will be accomplished through, compression, scaling, cropping or a combination of above.
+**Quest**: It is undecided whether this will be accomplished through, compression, scaling, cropping or a combination of above.
 
 ### Server (cloud) integration
 * Store information in online database.
