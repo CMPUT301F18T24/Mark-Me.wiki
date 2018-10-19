@@ -2,6 +2,8 @@ User functional requirements consists of functionality that the user will (almos
 
 ![Help!](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/301SystemHierarchy.png)
 
+Note: There is a mistake on this diagram, 1 patient can have more than 1 care provider and vice versa.
+
 To make it easier to understand the system, I created a concrete representation of some objects and how they will interact with each other. The requirements are organized per what that object will perform.
 
 # User Functional Requirements
@@ -20,8 +22,9 @@ To make it easier to understand the system, I created a concrete representation 
 * Add comment records to each patient's problems that exist in their list of patients.
 
 ### Patient Assigned
-* Keep track of a list of patients they are assigned to.
-**Quest**: What does assigned to  mean in this context?
+* Keep track of a list of patients they monitor.
+* A patient must add the care provider, to allow the care provider to view the patient's information.
+Note: This requirement was introduced from forum discussion feedback.
 
 ## Human body
 ### Body locations
@@ -48,7 +51,13 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
    1. Contain all keywords or,
    2. Are "near" a particular geo-location or,
    3. Are "near" a particular body location.
+
 **Quest**: We need to define, what is "near".
+
+* Patients can search for only their problems and records.
+* Care providers can search for only the problem and records of their patients.
+ 
+
 
 ## Records
 ### Record Details
