@@ -151,3 +151,71 @@
 |Related Artifacts:||
 |Notes:||
 |Open Issues:||
+
+|User Case Name:|PatientAttachPhotoToRecord (US 09.01.01,09.01.02)|
+|---|---|
+|Participating Actors:| Patient |
+|Goal:| Attach some amount of photos to a record|
+|Trigger:| Patient selects option to add photos to a problem record|
+|Precondition:| Patient has opened the records of an existing problem|
+|Postcondition:| Patient attaches some amount of photos to a problem record|
+|Basic Flow:| 1. Patient selects option to add photos to a problem record <br> 2. Patient is prompted to choose which photos they would like to add to a record <br> 3. Patient selects photos to attach and confirms the selection <br> 4. System saves photos to the selected record.  |
+|Exceptions:| 2. Patient picture size > 64KB <br> 2.1 System displays relevant error <br> 2.2 Patient is prompted to retry the picture upload <br> 3. Patient chooses to upload more than 10 photos <br> 3.1 System displays relevant error <br> 3.2 Patient is prompted to retry the picture upload |
+|Qualities:| System saves all photos in under 3 seconds|
+|Constraints:| 1. Photo size must be < 64KB <br> 2. Photo count <= 10|
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientCareProviderViewRecordPhoto (US 09.02.01,09.03.01)|
+|---|---|
+|Participating Actors:| Patient, Care Provider|
+|Goal:| View a photo attached to a problem record|
+|Trigger:| Actor selects one of the photos attached to a record|
+|Precondition:| Actor has opened an existing record with at least one photo|
+|Postcondition:| Photo is opened and presented to the Actor|
+|Basic Flow:| 1. Actor selected a photo to open<br> 2. The selected photo is presented to the user|
+|Exceptions:| 2. Photo fails to open <br> 2.1 Actor is presented with a relevant error <br> 2.2 Actor is returned to the problem record they were viewing |
+|Qualities:| Photo will open and be presented to the user in under 1 second|
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientAddRecordGeoLocation (US 10.01.01)|
+|---|---|
+|Participating Actors:| Patient|
+|Goal:| Patient adds a geo locations to some record|
+|Trigger:| Patient selects option to add a geo location to an existing record |
+|Precondition:| Patient is viewing some existing record|
+|Postcondition:| Patient adds a geo location to the record|
+|Basic Flow:| 1. Patient selects the option to attach a location to an existing record <br> 2. Patient is presented with a map and prompted to drop a location <br> 3. Patient selected a location on the map <br> 3.1 Patient selects current location option <br> 4. System saves selected location |
+|Exceptions:| 2. Patient has location settings off on their device <br> 2.1. System prompts patient to turn on location permission for the application <br> 2.2. System returns to the record Patient was viewing |
+|Qualities:| 1. Map interactions should respond immediately (no lag when scrolling) <br> 2. System will save selected location in under one second|
+|Constraints:| User must have location settings enabled|
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientProviderViewRecordLocation (US 10.02.01)|
+|---|---|
+|Participating Actors:| Patient, Care Provider|
+|Goal:| View the location of a record attached to a problem|
+|Trigger:| Actor selects a problem record which is of type location|
+|Precondition:| Patient has an existing record of type location|
+|Postcondition:| A map is presented to the Actor showing the location of the record|
+|Basic Flow:| 1. Patient selects a |
+|Exceptions:| |
+|Qualities:| |
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
