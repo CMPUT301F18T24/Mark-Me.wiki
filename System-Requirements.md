@@ -35,14 +35,14 @@ Note: This requirement was introduced from forum discussion feedback.
 
 ## Problems
 ### Task basics (ie. problems)
-* Problems include the following information: Title, date started and brief description (US 01.01.02-03)
+* (US 01.01.01-05) Problems include the following information: Title, date started and brief description 
   1. Titles have a maximum length of 30 characters.
   2. Descriptions have a maximum length of 300 characters.
-* Patients can view a list of their problems. (US 01.02.01)
+* (US 01.02.01) Patients can view a list of their problems. 
   1. Each list item will have a title, date and number of records.
-* Patients can edit the details associated with a problem. (US 01.01.01)
-* Patients can delete problems.
-* Patients can add records to a problem. (See records.)
+* (US 01.03.01) Patients can edit the details associated with a problem. 
+* (US 01.04.01) Patients can delete problems.
+* (US 01.05.01) Patients can add records to a problem. (See records.)
 
 Note: I interpreted the requirements here as only relevant to the a problem, not the records.
 
