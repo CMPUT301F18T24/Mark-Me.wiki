@@ -56,102 +56,6 @@
 |Basic Flow:|1. The system display a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
-|User Case Name:|View Records of a Problem|
-|---|---|
-|Participating Actors:|Patient, Care Provider|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|Add Record to a Problem|
-|---|---|
-|Participating Actors:|Patient|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|Add Care Comment to a Problem's Record|
-|---|---|
-|Participating Actors:|Care Provider|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|Add Photo to a Record|
-|---|---|
-|Participating Actors:|Patient|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|Select Geo-location for a Record|
-|---|---|
-|Participating Actors:|Patient|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|Select Body-location for a Record|
-|---|---|
-|Participating Actors:|Patient|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
 |User Case Name:|PatientAttachPhotoToRecord (US 09.01.01,09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
@@ -219,3 +123,5 @@
 |Related Artifacts:| |
 |Notes:| |
 |Open Issues:| |
+
+test test hopefully nothing goes wrong ....
