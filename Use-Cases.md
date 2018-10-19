@@ -210,7 +210,7 @@
 |Trigger:| Actor selects a problem record which is of type location|
 |Precondition:| Patient has an existing record of type location|
 |Postcondition:| A map is presented to the Actor showing the location of the record|
-|Basic Flow:| 1. Patient selects a |
+|Basic Flow:| 1. Patient selects a record |
 |Exceptions:| |
 |Qualities:| |
 |Constraints:| |
