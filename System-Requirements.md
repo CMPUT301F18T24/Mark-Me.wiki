@@ -40,7 +40,7 @@ Note: This requirement was introduced from forum discussion feedback.
   2. Descriptions have a maximum length of 300 characters.
 * Patients can view a list of their problems.
   1. Each list item will have a title, date and number of records.
-* Patients can edit the details associated with a problem
+* Patients can edit the details associated with a problem. (US 01.01.01)
 * Patients can delete problems.
 * Patients can add records to a problem. (See records.)
 
