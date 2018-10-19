@@ -56,15 +56,15 @@
 |Basic Flow:|1. The system display a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
-|User Case Name:|PatientAttachPhotoToRecord (US 09.01.01,09.01.02)|
+|User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 09.01.01,09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
-|Goal:| Attach some amount of photos to a record|
-|Trigger:| Patient selects option to add photos to a problem record|
+|Goal:| Attach a photos to a record|
+|Trigger:| Patient selects option to add photo to a problem record|
 |Precondition:| Patient has opened the records of an existing problem|
-|Postcondition:| Patient attaches some amount of photos to a problem record|
-|Basic Flow:| 1. Patient selects option to add photos to a problem record <br> 2. Patient is prompted to choose which photos they would like to add to a record <br> 3. Patient selects photos to attach and confirms the selection <br> 4. System saves photos to the selected record.  |
-|Exceptions:| 2. Patient picture size > 64KB <br> 2.1 System displays relevant error <br> 2.2 Patient is prompted to retry the picture upload <br> 3. Patient chooses to upload more than 10 photos <br> 3.1 System displays relevant error <br> 3.2 Patient is prompted to retry the picture upload |
+|Postcondition:| Patient adds a photo to a problem record|
+|Basic Flow:| 1. Patient selects option to add photo to a problem record <br> 2 Patient prompted with the camera to take a photo <br> 3. Patient takes a photo they would like to add as a record <br> 4. Patient confirms adding the attached photo <br> 4.1 Patient chooses to retake photo and is returned to the camera  <br> 5. System saves photos to the selected record.  |
+|Exceptions:| 2. Patient picture size > 64KB <br> 2.1 System displays relevant error <br> 2.2 Patient is prompted to retry the picture upload <br> 3. Patient chooses to upload more than 10 photos <br> 3.1 System displays relevant error <br> 3.2 Patient is prompted to retry the picture upload <br> 4. Patient cancels taking a photo <br> 4.1 System returns to record the Patient was viewing |
 |Qualities:| System saves all photos in under 3 seconds|
 |Constraints:| 1. Photo size must be < 64KB <br> 2. Photo count <= 10|
 |Includes:| |
@@ -111,12 +111,30 @@
 |---|---|
 |Participating Actors:| Patient, Care Provider|
 |Goal:| View the location of a record attached to a problem|
-|Trigger:| Actor selects a problem record which is of type location|
-|Precondition:| Patient has an existing record of type location|
+|Trigger:| Actor selects the geolocation of a problem|
+|Precondition:| Patient has an existing record of with a geolocation|
 |Postcondition:| A map is presented to the Actor showing the location of the record|
-|Basic Flow:| 1. Patient selects a record |
+|Basic Flow:| 1. Actor selects a the location attached to an existing record. <br>
+2. A map is presented to the Actor, with the record's location marked.|
 |Exceptions:| |
-|Qualities:| |
+|Qualities:| Map will be presented to the user in less than one second|
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientProviderViewAllRecordLocations (US 10.03.01)|
+|---|---|
+|Participating Actors:| Patient, Care Provider|
+|Goal:| View all locations of records of which the patient has locations|
+|Trigger:| Actor selects a the map button to display all record locations|
+|Precondition:| Patient has an existing record of type location|
+|Postcondition:| A map is presented to the Actor showing the locations of all records|
+|Basic Flow:| 1. Actor selects the map button <br> 2. Actor is presented with a map of all a patients records|
+|Exceptions:| |
+|Qualities:| Map is presented to the user in under 2 seconds|
 |Constraints:| |
 |Includes:| |
 |Extends:| |
