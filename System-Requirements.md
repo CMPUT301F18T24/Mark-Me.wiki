@@ -35,9 +35,10 @@ Note: This requirement was introduced from forum discussion feedback.
 
 ## Problems
 ### Task basics (ie. problems)
-* (US 01.01.01-05) Problems include the following information: Title, date started and brief description 
-  1. Titles have a maximum length of 30 characters.
-  2. Descriptions have a maximum length of 300 characters.
+* (US 01.01.01) Patients can record new problems.
+* (US 01.01.01) Problems include the following information: Title, date started and brief description 
+  1. (US 01.02.01) Titles have a maximum length of 30 characters.
+  2. (US 01.03.01) Descriptions have a maximum length of 300 characters.
 * (US 01.02.01) Patients can view a list of their problems. 
   1. Each list item will have a title, date and number of records.
 * (US 01.03.01) Patients can edit the details associated with a problem. 
