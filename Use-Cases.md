@@ -72,6 +72,23 @@
 |Notes:||
 |Open Issues:||
 
+|User Case Name:|PatientCareProviderViewRecordOfProblem (US 02.01.01)|
+|---|---|
+|Participating Actors:|Patient, Care Provider|
+|Goal:|A list of records for a given problem is visible to the patient or his care provider|
+|Trigger:|Selecting the problem of the Patient|
+|Precondition:|The user is viewing the list problems.|
+|Postcondition:|A list of records for the given problem is displayed|
+|Basic Flow:|1. User selects a problem from the list of problem <br> 2. System queries all the records associated to the problem <br> 3. System displays each record using its title, description, photo, "etc"|
+|Exception:|2. System does not find any records associated to the problem <br> 2.1. System displays an empty list and notifies the user that no records exists|
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:|"User" refers to either the Patient or the Care Provider who are using the app|
+|Open Issues:||
+
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
