@@ -142,4 +142,78 @@
 |Notes:| |
 |Open Issues:| |
 
+|User Case Name:|PatientEditProblemRecordOffline(US 08.01.01)|
+|---|---|
+|Participating Actors:| Patient|
+|Goal:| Edit existing problem while offline|
+|Trigger:| Actor selects the button to edit problem records while offline|
+|Precondition:| 1. Patient has no network connectivity <br> 2. Patient has existing editable problem|
+|Postcondition:| System syncs all edits to the problems with the server|
+|Basic Flow:| 1. Actor selects edit button for a problem record <br> 2. Actor edits a problem record  <br> 3. Actor confirms changes made <br> 4. System internally saves changes made to records
+<br> 5. System syncs changes in the background once connection is restored  |
+|Exceptions:| |
+|Qualities:| Saving data once reconnected will be done without impeding the Actor|
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientAddProblemRecordOffline(US 08.01.01)|
+|---|---|
+|Participating Actors:| Patient|
+|Goal:| Add new problem or problem record while offline|
+|Trigger:| Actor selects the button to add problem or problem records while offline|
+|Precondition:| Patient has no network connectivity|
+|Postcondition:| System syncs all edits to the problems and records with the server|
+|Basic Flow:| 1. Actor selects edit button for a problem record <br> 2. Actor edits a problem record  <br> 3. Actor confirms changes made <br> 4. System internally saves changes made to records
+<br> 5. System syncs changes in the background once connection is restored  |
+|Exceptions:| |
+|Qualities:| Saving data once reconnected will be done without impeding the Actor|
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|CareProviderAddPatient(US 07.01.01)|
+|---|---|
+|Participating Actors:| Care Provider, Patient|
+|Goal:| Add assigned patient to Care Provider|
+|Trigger:| Care Provider selects button to add a new patient|
+|Precondition:| Care Provider is has been assigned a Patient|
+|Postcondition:| Care Provider adds a Patient to their list of Patients|
+|Basic Flow:| 1. Care Provider selects button to add new Patient <br> 2. Care Provider
+is prompted by the system to enter a name <br> 3. Care Provider enters the Patients name that
+they are assigned to and confirms <br> 4. System saves changes made
+<br> 5. System syncs changes in the background once connection is restored  |
+|Exceptions:| 2. Care Provider is not assigned to Patient <br> 2.1 System promts Care Provider that they
+do not have permission and to make another selection |
+|Qualities:| System will attempt to autofill matches when searching for names|
+|Constraints:| 1. Patient must exist 2. Patient must be assigned to Care Provider|
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|CareProviderBrowsePatientProblems(US 07.01.02)|
+|---|---|
+|Participating Actors:| Care Provider, Patient|
+|Goal:| Add assigned patient to Care Provider|
+|Trigger:| Care Provider selects button to view Patient problems|
+|Precondition:| Care Provider is assigned a Patient and that Patient has been added under the Care Provider|
+|Postcondition:| Care Provider views a Patients problems|
+|Basic Flow:| 1. Care Provider selects button to view Patient from list of their Patients <br> 2. System retrieves Patient data <br> 3. System presents Patient problems to the Care Provider |
+|Exceptions:| 2. Care Provider is offline <br> 2.1 System the Care Provider to turn restore connection
+and try again |
+|Qualities:| |
+|Constraints:| System will display Patient data in under 2 seconds |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
 test test hopefully nothing goes wrong ....
