@@ -56,14 +56,14 @@
 |Basic Flow:|1. The system display a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
-|User Case Name:|PatientCreatesRecordForAProblem (US 01.05.01, 02.02.01)|
+|User Case Name:|PatientCreatesRecordForAProblem (US 01.05.01, 02.02.01, 02.08.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Create and add a new record to an existing problem|
 |Trigger:|Patient presses a button which signifies to "create a new record"|
 |Precondition:|The problem that will be linked to the record must already exist and is visible to the Patient|
 |Postcondition:|New record is added to the existing problem|
-|Basic Flow:|1. Patient selects the problem that will contain the new record. <br> 2. Patient presses the "create new record" button <br> 3. System appends a new record to the selected problem <br> 4. System displays empty, modifiable, record to Patient|
+|Basic Flow:|1. Patient selects the problem that will contain the new record. <br> 2. Patient presses the "create new record" button <br> 3. System appends a new record to the selected problem and associates a timestamp to the record <br> 4. System displays empty, modifiable, record to Patient|
 |Qualities:||
 |Constraints:||
 |Includes:||
@@ -72,7 +72,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 09.01.01, 09.01.02)|
+|User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Attach a photos to a record|
@@ -106,7 +106,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientAddRecordGeoLocation (US 10.01.01)|
+|User Case Name:|PatientAddRecordGeoLocation (US 02.03.01, US 10.01.01)|
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Patient adds a geo locations to some record|
