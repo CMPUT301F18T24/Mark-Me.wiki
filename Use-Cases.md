@@ -15,7 +15,7 @@
 |Open Issues:||
 
 
-|User Case Name:|PatientRecordsNewProblem (US 01.01.01 and US 01.01.02 and US 01.01.03)|
+|User Case Name:|PatientRecordsNewProblem (US 01.01.01, US 01.01.02, US 01.01.03)|
 |---|---|        
 |Participating Actors:|Patient|
 |Goal:| Record a problem|
@@ -35,7 +35,7 @@
 |Postcondition:|Problem is deleted.|
 |Basic Flow:|1. Patient is prompted to confirm deletion. <br> 2. Patient presses confirm. <br> 3. System removes the problem and all dependant records, body locations and notifications from storage.|
 
-|User Case Name:|PatientEditsAProblems (US 01.03.01)|
+|User Case Name:|PatientEditsAProblems (US 01.03.01, US 01.01.02, US 01.01.03)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Edit a problem.|
@@ -56,7 +56,7 @@
 |Basic Flow:|1. The system display a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
-|User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 09.01.01,09.01.02)|
+|User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Attach a photos to a record|
@@ -73,7 +73,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientCareProviderViewRecordPhoto (US 09.02.01,09.03.01)|
+|User Case Name:|PatientCareProviderViewRecordPhoto (US 09.02.01, 09.03.01)|
 |---|---|
 |Participating Actors:| Patient, Care Provider|
 |Goal:| View a photo attached to a problem record|
