@@ -15,7 +15,7 @@
 |Open Issues:||
 
 
-|User Case Name:|PatientRecordsNewProblem (US 01.01.01, US 01.01.02, US 01.01.03)|
+|User Case Name:|PatientCreatesNewProblem (US 01.01.01, US 01.01.02, US 01.01.03)|
 |---|---|        
 |Participating Actors:|Patient|
 |Goal:| Record a problem|
@@ -55,6 +55,22 @@
 |Postcondition:|A list of all problems is displayed.|
 |Basic Flow:|1. The system display a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
+
+|User Case Name:|PatientCreatesRecordForAProblem (US 01.05.01, 02.02.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:|Create and add a new record to an existing problem|
+|Trigger:|Patient presses a button which signifies to "create a new record"|
+|Precondition:|The problem that will be linked to the record, must already exist|
+|Postcondition:|New record is added to the existing problem|
+|Basic Flow:|1. Patient selects the problem that will contain the new record. <br> 2. Patient presses the "create new record" button <br> 3. System appends a new record to the selected problem <br> 4. System displays empty, modifiable, record to Patient|
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
 
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 09.01.01, 09.01.02)|
 |---|---|
