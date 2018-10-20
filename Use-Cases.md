@@ -183,9 +183,7 @@
 |Trigger:| Care Provider selects button to add a new patient|
 |Precondition:| Care Provider is has been assigned a Patient|
 |Postcondition:| Care Provider adds a Patient to their list of Patients|
-|Basic Flow:| 1. Care Provider selects button to add new Patient <br> 2. Care Provider
-is prompted by the system to enter a name <br> 3. Care Provider enters the Patients name that <br>
-they are assigned to and confirms <br> 4. System saves changes made <br> 5. System syncs changes in the background once connection is restored  |
+|Basic Flow:| 1. Care Provider selects button to add new Patient <br> 2. Care Provider is prompted by the system to enter a name <br> 3. Care Provider enters the Patients name that they are assigned to and confirms <br> 4. System saves changes made <br> 5. System syncs changes in the background once connection is restored|
 |Exceptions:| 2. Care Provider is not assigned to Patient <br> 2.1 System promts Care Provider that they do not have permission and to make another selection |
 |Qualities:| System will attempt to autofill matches when searching for names|
 |Constraints:| 1. Patient must exist 2. Patient must be assigned to Care Provider|
