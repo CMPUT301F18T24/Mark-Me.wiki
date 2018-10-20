@@ -89,6 +89,22 @@
 |Notes:|"User" refers to either the Patient or the Care Provider who are using the app|
 |Open Issues:||
 
+|User Case Name:|PatientSpecifiesRecordBodyLocation ()|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:|Patient specifies a body location to a record|
+|Trigger:|Patient clicks the body-location field on a record|
+|Precondition:|Patient is viewing the record that he wishes to associate a body-location to|
+|Postcondition:|Record displays the body-location that was selected by the user|
+|Basic Flow:|1. Patient clicks on the body-location field <br> 2. System displays all the body-locations and prompts Patient to select a body-location <br> 3. Patient selects body-location <br> 4. System stores the new body-location to the record and displays it|
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
