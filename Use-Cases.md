@@ -61,7 +61,7 @@
 |Participating Actors:|Patient|
 |Goal:|Create and add a new record to an existing problem|
 |Trigger:|Patient presses a button which signifies to "create a new record"|
-|Precondition:|The problem that will be linked to the record, must already exist|
+|Precondition:|The problem that will be linked to the record must already exist and is visible to the Patient|
 |Postcondition:|New record is added to the existing problem|
 |Basic Flow:|1. Patient selects the problem that will contain the new record. <br> 2. Patient presses the "create new record" button <br> 3. System appends a new record to the selected problem <br> 4. System displays empty, modifiable, record to Patient|
 |Qualities:||
