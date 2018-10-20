@@ -139,15 +139,15 @@
 5. System returns to the "body-location" section of the app with new photos visable |
 |Exceptions:|
 2. System does not detect front-body photo <br>
-2.1 System prompts user to add front-body photo
-2.2 User submits front-body photo <br>
-2.3 System stores front-body photo <br>
-2.4 Go to 2. <br>
+2.1 System prompts user to add front-body photo <br>
+2.2 Go to 3 <br>
 <br>
 2. System does not detect back-body photo <br>
-2.1 System prompts user to add front-body photo
-2.2 User submits front-body photo <br>
-2.3 System stores front-body photo <br>|
+2.1 System prompts user to add back-body photo <br>
+2.2 Go to 3 <br>
+<br>
+3. Patient cancels submitting photo <br>
+3.1 Got to 5|
 |Qualities:| |
 |Constraints:| |
 |Includes:| |
