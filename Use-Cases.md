@@ -196,7 +196,7 @@
 |Postcondition:| The body-location is indicated clearly on the photo |
 |Basic Flow:|
 1. Patient selects a body-location point <br>
-2. System displays the body-location photo
+2. System displays the body-location photo <br>
 3. System highlights specific body-location in the photo |
 |Exceptions:|  |
 |Qualities:|  |
