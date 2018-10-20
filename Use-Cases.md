@@ -15,7 +15,7 @@
 |Open Issues:||
 
 
-|User Case Name:|PatientRecordsNewProblem (US 01.01.01)|
+|User Case Name:|PatientRecordsNewProblem (US 01.01.01 and US 01.01.02 and US 01.01.03)|
 |---|---|        
 |Participating Actors:|Patient|
 |Goal:| Record a problem|
