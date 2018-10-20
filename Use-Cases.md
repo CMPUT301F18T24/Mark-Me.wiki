@@ -114,8 +114,7 @@
 |Trigger:| Actor selects the geolocation of a problem|
 |Precondition:| Patient has an existing record of with a geolocation|
 |Postcondition:| A map is presented to the Actor showing the location of the record|
-|Basic Flow:| 1. Actor selects a the location attached to an existing record. <br>
-2. A map is presented to the Actor, with the record's location marked.|
+|Basic Flow:| 1. Actor selects a the location attached to an existing record. <br> 2. A map is presented to the Actor, with the record's location marked.|
 |Exceptions:| |
 |Qualities:| Map will be presented to the user in less than one second|
 |Constraints:| |
