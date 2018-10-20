@@ -211,7 +211,7 @@ and try again |
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientUploadBodyPhotos (US 11.01.01 and 11.03.01)|
+|User Case Name:|PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Patient can upload photos of his body |
@@ -219,8 +219,7 @@ and try again |
 |Precondition:| Patient is in the "body-location" section of the app. |
 |Postcondition:| Uploaded photos of body are visible in the "body-location" section of the app. |
 |Basic Flow:| 1. Patient presses the upload button <br> 2. System prompts user to add a general body photo <br> 3. Patient submits general body photo <br> 4. System stores general body-photo <br> 5. System returns to the "body-location" section of the app with new photos visable |
-|Exceptions:| 2. System does not detect front-body photo <br> 2.1. System prompts user to add front-body photo <br> 2.2. Go to 3 <br> <br> 2. System does not detect back-body photo <br> 2.1. System prompts user to add back-body photo <br> 2.2. Go to 3 <br> <br>
-3. Patient cancels submitting photo <br> 3.1. Got to 5|
+|Exceptions:| 2. System does not detect front-body photo <br> 2.1. System prompts user to add front-body photo <br> 2.2. Go to 3 <br> <br> 2. System does not detect back-body photo <br> 2.1. System prompts user to add back-body photo <br> 2.2. Go to 3 <br> <br> 3. Patient cancels submitting photo <br> 3.1. Got to 5|
 |Qualities:| |
 |Constraints:| |
 |Includes:| |
@@ -237,8 +236,7 @@ and try again |
 |Precondition:| Patient knows which body-location to choose, and the body-location photo already exists and is currently visible within the app |
 |Postcondition:| The selected body-location is referenced clearly |
 |Basic Flow:| 1. Patient selects an existing body-location photos <br> 2. System displays the selected body-location photo <br> 3. Patient clicks on a point in the body-location photo <br> 4. System displays selected point <br> 5. Patient confirms selected point <br> 6. System references selected point as a body-location and returns to previous program flow |
-|Exceptions:| 1. Patient cancels body-location photo selection <br> 1.1 System returns to previous program flow <br> <br>
-3. Patient confirms the entire photo as a body-location <br> 3.1. Go to 6 <br> <br> 3. Patient cancels the current photo as a body-location <br> 3.1. Go to 1|
+|Exceptions:| 1. Patient cancels body-location photo selection <br> 1.1 System returns to previous program flow <br> <br> 3. Patient confirms the entire photo as a body-location <br> 3.1. Go to 6 <br> <br> 3. Patient cancels the current photo as a body-location <br> 3.1. Go to 1|
 |Qualities:| |
 |Constraints:| |
 |Includes:| |
@@ -254,10 +252,7 @@ and try again |
 |Trigger:| Patient selects a body-location to view |
 |Precondition:| Patient knows which body-location to choose, and the body-location photo is currently visible within the app |
 |Postcondition:| The body-location is indicated clearly on the photo |
-|Basic Flow:|
-1. Patient selects a body-location point <br>
-2. System displays the body-location photo <br>
-3. System highlights specific body-location in the photo |
+|Basic Flow:| 1. Patient selects a body-location point <br> 2. System displays the body-location photo <br> 3. System highlights specific body-location in the photo |
 |Exceptions:|  |
 |Qualities:|  |
 |Constraints:|  |
