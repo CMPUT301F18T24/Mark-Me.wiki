@@ -1,4 +1,4 @@
-User functional requirements consists of functionality that the user will (almost) directly interact with. System performance requirements consists of any back-end functionality that the system must perform.
+User functional requirements consist of functionality that the user will (almost) directly interact with. System performance requirements consist of any back-end functionality that the system must perform.
 
 ![Help!](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/301SystemHierarchy.png)
 
@@ -10,7 +10,7 @@ To make it easier to understand the system, I created a concrete representation 
 ## Patient
 ### User Profile
 * Each patient has one user profile.
-* Each profile has a **unique user ID** (of at least 8 characters) and contact information consisting of an **email address** and a **phone number**.
+* Each profile has a **unique user ID** (of at least 8 characters) and contact information consisting of a**email address** and a **phone number**.
 * Each patient can edit their own profile.
 * The contact information corresponding to a username should be retrievable by patients or care providers. Note: This is only applicable whenever we list usernames. ie. We do not have to design an address book.
 
@@ -36,7 +36,7 @@ Note: This requirement was introduced from forum discussion feedback.
 ## Problems
 ### Task basics (ie. problems)
 * (US 01.01.01) Patients can record new problems.
-* (US 01.01.01) Problems include the following information: Title, date started and brief description 
+* (US 01.01.01) Problems include the following information: Title, date started and a brief description 
   1. (US 01.02.01) Titles have a maximum length of 30 characters.
   2. (US 01.03.01) Descriptions have a maximum length of 300 characters.
 * (US 01.02.01) Patients can view a list of their problems. 
@@ -45,7 +45,7 @@ Note: This requirement was introduced from forum discussion feedback.
 * (US 01.04.01) Patients can delete problems.
 * (US 01.05.01) Patients can add records to a problem. (See records.)
 
-Note: I interpreted the requirements here as only relevant to the a problem, not the records.
+Note: I interpreted the requirements here as only relevant to the problem, not the records.
 
 ### Searching
 * Users can specify a set of keywords to search for all **problems** or **records** that:
@@ -96,9 +96,9 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
 ### Server (cloud) integration
 * Store information in online database.
  
-### Offline behavior
+### Offline behaviour
 * Patient can add/edit their problems and records offline.
-* Changes should synchronize to online database when the patient is online.
+* Changes should synchronize to the online database when the patient is online.
 
 ### Minimum requirements?
 ...
@@ -110,3 +110,4 @@ Note: I interpreted the requirements here as only relevant to the a problem, not
 * When taking photos, a light sensor will detect the lighting conditions to ensure an optimal photo is taken. (Or we could encourage the usage of flash.)
 * For a record, allow for the attachment of photos through the gallery.
 * For the notifications, there should be a custom reminder per problem, that is adjustable per problem.
+* Add stats to the app, how many problems have not been viewed by the care provider. 

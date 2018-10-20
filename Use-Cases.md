@@ -56,15 +56,15 @@
 |Basic Flow:|1. The system display a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
-|User Case Name:|PatientAttachPhotoToRecord (US 09.01.01,09.01.02)|
+|User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 09.01.01,09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
-|Goal:| Attach some amount of photos to a record|
-|Trigger:| Patient selects option to add photos to a problem record|
+|Goal:| Attach a photos to a record|
+|Trigger:| Patient selects option to add photo to a problem record|
 |Precondition:| Patient has opened the records of an existing problem|
-|Postcondition:| Patient attaches some amount of photos to a problem record|
-|Basic Flow:| 1. Patient selects option to add photos to a problem record <br> 2. Patient is prompted to choose which photos they would like to add to a record <br> 3. Patient selects photos to attach and confirms the selection <br> 4. System saves photos to the selected record.  |
-|Exceptions:| 2. Patient picture size > 64KB <br> 2.1 System displays relevant error <br> 2.2 Patient is prompted to retry the picture upload <br> 3. Patient chooses to upload more than 10 photos <br> 3.1 System displays relevant error <br> 3.2 Patient is prompted to retry the picture upload |
+|Postcondition:| Patient adds a photo to a problem record|
+|Basic Flow:| 1. Patient selects option to add photo to a problem record <br> 2 Patient prompted with the camera to take a photo <br> 3. Patient takes a photo they would like to add as a record <br> 4. Patient confirms adding the attached photo <br> 4.1 Patient chooses to retake photo and is returned to the camera  <br> 5. System saves photos to the selected record.  |
+|Exceptions:| 2. Patient picture size > 64KB <br> 2.1 System displays relevant error <br> 2.2 Patient is prompted to retry the picture upload <br> 3. Patient chooses to upload more than 10 photos <br> 3.1 System displays relevant error <br> 3.2 Patient is prompted to retry the picture upload <br> 4. Patient cancels taking a photo <br> 4.1 System returns to record the Patient was viewing |
 |Qualities:| System saves all photos in under 3 seconds|
 |Constraints:| 1. Photo size must be < 64KB <br> 2. Photo count <= 10|
 |Includes:| |
@@ -111,13 +111,100 @@
 |---|---|
 |Participating Actors:| Patient, Care Provider|
 |Goal:| View the location of a record attached to a problem|
-|Trigger:| Actor selects a problem record which is of type location|
-|Precondition:| Patient has an existing record of type location|
+|Trigger:| Actor selects the geolocation of a problem|
+|Precondition:| Patient has an existing record of with a geolocation|
 |Postcondition:| A map is presented to the Actor showing the location of the record|
-|Basic Flow:| 1. Patient selects a record |
+|Basic Flow:| 1. Actor selects a the location attached to an existing record. <br>
+2. A map is presented to the Actor, with the record's location marked.|
 |Exceptions:| |
-|Qualities:| |
+|Qualities:| Map will be presented to the user in less than one second|
 |Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientProviderViewAllRecordLocations (US 10.03.01)|
+|---|---|
+|Participating Actors:| Patient, Care Provider|
+|Goal:| View all locations of records of which the patient has locations|
+|Trigger:| Actor selects a the map button to display all record locations|
+|Precondition:| Patient has an existing record of type location|
+|Postcondition:| A map is presented to the Actor showing the locations of all records|
+|Basic Flow:| 1. Actor selects the map button <br> 2. Actor is presented with a map of all a patients records|
+|Exceptions:| |
+|Qualities:| Map is presented to the user in under 2 seconds|
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientEditProblemRecordOffline(US 08.01.01)|
+|---|---|
+|Participating Actors:| Patient|
+|Goal:| Edit existing problem while offline|
+|Trigger:| Actor selects the button to edit problem records while offline|
+|Precondition:| 1. Patient has no network connectivity <br> 2. Patient has existing editable problem|
+|Postcondition:| System syncs all edits to the problems with the server|
+|Basic Flow:| 1. Actor selects edit button for a problem record <br> 2. Actor edits a problem record  <br> 3. Actor confirms changes made <br> 4. System internally saves changes made to records <br> 5. System syncs changes in the background once connection is restored  |
+|Exceptions:| |
+|Qualities:| Saving data once reconnected will be done without impeding the Actor|
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|PatientAddProblemRecordOffline(US 08.01.01)|
+|---|---|
+|Participating Actors:| Patient|
+|Goal:| Add new problem or problem record while offline|
+|Trigger:| Actor selects the button to add problem or problem records while offline|
+|Precondition:| Patient has no network connectivity|
+|Postcondition:| System syncs all edits to the problems and records with the server|
+|Basic Flow:| 1. Actor selects edit button for a problem record <br> 2. Actor edits a problem record  <br> 3. Actor confirms changes made <br> 4. System internally saves changes made to records <br> 5. System syncs changes in the background once connection is restored  |
+|Exceptions:| |
+|Qualities:| Saving data once reconnected will be done without impeding the Actor|
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|CareProviderAddPatient(US 07.01.01)|
+|---|---|
+|Participating Actors:| Care Provider, Patient|
+|Goal:| Add assigned patient to Care Provider|
+|Trigger:| Care Provider selects button to add a new patient|
+|Precondition:| Care Provider is has been assigned a Patient|
+|Postcondition:| Care Provider adds a Patient to their list of Patients|
+|Basic Flow:| 1. Care Provider selects button to add new Patient <br> 2. Care Provider is prompted by the system to enter a name <br> 3. Care Provider enters the Patients name that they are assigned to and confirms <br> 4. System saves changes made <br> 5. System syncs changes in the background once connection is restored|
+|Exceptions:| 2. Care Provider is not assigned to Patient <br> 2.1 System promts Care Provider that they do not have permission and to make another selection |
+|Qualities:| System will attempt to autofill matches when searching for names|
+|Constraints:| 1. Patient must exist 2. Patient must be assigned to Care Provider|
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
+|User Case Name:|CareProviderBrowsePatientProblems(US 07.01.02)|
+|---|---|
+|Participating Actors:| Care Provider, Patient|
+|Goal:| Add assigned patient to Care Provider|
+|Trigger:| Care Provider selects button to view Patient problems|
+|Precondition:| Care Provider is assigned a Patient and that Patient has been added under the Care Provider|
+|Postcondition:| Care Provider views a Patients problems|
+|Basic Flow:| 1. Care Provider selects button to view Patient from list of their Patients <br> 2. System retrieves Patient data <br> 3. System presents Patient problems to the Care Provider |
+|Exceptions:| 2. Care Provider is offline <br> 2.1 System the Care Provider to turn restore connection
+and try again |
+|Qualities:| |
+|Constraints:| System will display Patient data in under 2 seconds |
 |Includes:| |
 |Extends:| |
 |Related Artifacts:| |
@@ -131,30 +218,16 @@
 |Trigger:| Patient presses an "upload" button. |
 |Precondition:| Patient is in the "body-location" section of the app. |
 |Postcondition:| Uploaded photos of body are visible in the "body-location" section of the app. |
-|Basic Flow:|
-1. Patient presses the upload button <br>
-2. System prompts user to add a general body photo <br>
-3. Patient submits general body photo <br>
-4. System stores general body-photo <br>
-5. System returns to the "body-location" section of the app with new photos visable |
-|Exceptions:|
-2. System does not detect front-body photo <br>
-2.1. System prompts user to add front-body photo <br>
-2.2. Go to 3 <br>
-<br>
-2. System does not detect back-body photo <br>
-2.1. System prompts user to add back-body photo <br>
-2.2. Go to 3 <br>
-<br>
-3. Patient cancels submitting photo <br>
-3.1. Got to 5|
+|Basic Flow:| 1. Patient presses the upload button <br> 2. System prompts user to add a general body photo <br> 3. Patient submits general body photo <br> 4. System stores general body-photo <br> 5. System returns to the "body-location" section of the app with new photos visable |
+|Exceptions:| 2. System does not detect front-body photo <br> 2.1. System prompts user to add front-body photo <br> 2.2. Go to 3 <br> <br> 2. System does not detect back-body photo <br> 2.1. System prompts user to add back-body photo <br> 2.2. Go to 3 <br> <br>
+3. Patient cancels submitting photo <br> 3.1. Got to 5|
 |Qualities:| |
 |Constraints:| |
 |Includes:| |
-|Extends:| |
+|Extends:| PatientViewsBodyLocation |
 |Related Artifacts:| |
-|Notes:| |
-|Open Issues:| |
+|Notes:|  |
+|Open Issues:|  |
 
 |User Case Name:|PatientSelectsBodyLocation (US 11.02.01) |
 |---|---|
@@ -163,29 +236,16 @@
 |Trigger:| Patient clicks on the body-location photo or selects a point on the body-location photo |
 |Precondition:| Patient knows which body-location to choose, and the body-location photo already exists and is currently visible within the app |
 |Postcondition:| The selected body-location is referenced clearly |
-|Basic Flow:|
-1. Patient selects an existing body-location photos <br>
-2. System displays the selected body-location photo <br>
-3. Patient clicks on a point in the body-location photo <br>
-4. System displays selected point <br>
-5. Patient confirms selected point <br>
-6. System references selected point as a body-location and returns to previous program flow |
-|Exceptions:|
-1. Patient cancels body-location photo selection <br>
-1.1 System returns to previous program flow <br>
-<br>
-3. Patient confirms the entire photo as a body-location <br>
-3.1. Go to 6 <br>
-<br>
-3. Patient cancels the current photo as a body-location <br>
-3.1. Go to 1|
+|Basic Flow:| 1. Patient selects an existing body-location photos <br> 2. System displays the selected body-location photo <br> 3. Patient clicks on a point in the body-location photo <br> 4. System displays selected point <br> 5. Patient confirms selected point <br> 6. System references selected point as a body-location and returns to previous program flow |
+|Exceptions:| 1. Patient cancels body-location photo selection <br> 1.1 System returns to previous program flow <br> <br>
+3. Patient confirms the entire photo as a body-location <br> 3.1. Go to 6 <br> <br> 3. Patient cancels the current photo as a body-location <br> 3.1. Go to 1|
 |Qualities:| |
 |Constraints:| |
 |Includes:| |
 |Extends:| PatientViewsBodyLocation |
 |Related Artifacts:| |
-|Notes:| |
-|Open Issues:| |
+|Notes:|  |
+|Open Issues:|  |
 
 |User Case Name:|PatientViewsBodyLocation (US 11.04.01) |
 |---|---|
