@@ -89,7 +89,7 @@
 |Notes:|"User" refers to either the Patient or the Care Provider who are using the app|
 |Open Issues:||
 
-|User Case Name:|PatientSpecifiesRecordBodyLocation ()|
+|User Case Name:|PatientSpecifiesBodyLocationForRecord (02.04.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient specifies a body location to a record|
@@ -104,6 +104,23 @@
 |Related Artifacts:||
 |Notes:||
 |Open Issues:||
+
+|User Case Name:|PatientSpecifiesTitleAndCommentForRecord (02.04.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:|Patient specifies a title and comment for a record|
+|Trigger:|Patient clicks the title/comment field on a record|
+|Precondition:|Patient is viewing the record that he wishes to associate a title and comment to|
+|Postcondition:|Record displays the title and comment given by the user|
+|Basic Flow:|1. Patient clicks on the title text field <br> 2. System displays keyboard input and prompts user to enter title <br> 3. User enters title into the text field <br> 4. System stores the new title for the record and displays it <br> 5. Patient clicks on comment text field. <br> 5. System displays keyboard input and prompts user to enter comment <br> 6. User enters comment into the text field <br> 7. System stores new comment for the record and displays it.|
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:|For consistency, we should perhaps limit the title length to 30 characters and comment length to 300 characters as per US 01.01.02 and US 01.01.03|
 
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
