@@ -162,7 +162,7 @@
 |Goal:| Patient can reference a location on his body using his body-location photos |
 |Trigger:| Patient clicks on the body-location photo or selects a point on the body-location photo |
 |Precondition:| Patient knows which body-location to choose, and the body-location photo already exists and is currently visible within the app |
-|Postcondition:| The selected body-location is indicated clearly |
+|Postcondition:| The selected body-location is referenced clearly |
 |Basic Flow:|
 1. Patient selects an existing body-location photos <br>
 2. System displays the selected body-location photo <br>
@@ -182,7 +182,27 @@
 |Qualities:| |
 |Constraints:| |
 |Includes:| |
-|Extends:| |
+|Extends:| PatientViewsBodyLocation |
 |Related Artifacts:| |
 |Notes:| |
 |Open Issues:| |
+
+|User Case Name:|PatientViewsBodyLocation (US 11.04.01) |
+|---|---|
+|Participating Actors:| Patient |
+|Goal:| Patient can see how a body-location point correlates to the body-location photo |
+|Trigger:| Patient selects a body-location to view |
+|Precondition:| Patient knows which body-location to choose, and the body-location photo is currently visible within the app |
+|Postcondition:| The body-location is indicated clearly on the photo |
+|Basic Flow:|
+1. Patient selects a body-location point <br>
+2. System displays the body-location photo
+3. System highlights specific body-location in the photo |
+|Exceptions:|  |
+|Qualities:|  |
+|Constraints:|  |
+|Includes:|  |
+|Extends:|  |
+|Related Artifacts:| |
+|Notes:|  |
+|Open Issues:|  |
