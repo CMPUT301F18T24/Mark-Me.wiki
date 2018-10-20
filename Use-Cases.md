@@ -124,4 +124,34 @@
 |Notes:| |
 |Open Issues:| |
 
-test test hopefully nothing goes wrong ....
+|User Case Name:|PatientUploadBodyPhotos (US 11.01.01)|
+|---|---|
+|Participating Actors:| Patient |
+|Goal:| Patient can upload photos of his body so that records can reference locations on these photos |
+|Trigger:| Patient presses an "upload" button. |
+|Precondition:| Patient is in the "body-location" section of the app. |
+|Postcondition:| Uploaded photos of body are visible in the "body-location" section of the app. |
+|Basic Flow:|
+1. Patient presses the upload button <br>
+2. System prompts user to add a general body photo <br>
+3. Patient submits general body photo <br>
+4. System stores general body-photo <br>
+5. System returns to the "body-location" section of the app with new photos visable |
+|Exceptions:|
+2. System does not detect front-body photo <br>
+2.1 System prompts user to add front-body photo
+2.2 User submits front-body photo <br>
+2.3 System stores front-body photo <br>
+2.4 Go to 2. <br>
+<br>
+2. System does not detect back-body photo <br>
+2.1 System prompts user to add front-body photo
+2.2 User submits front-body photo <br>
+2.3 System stores front-body photo <br>|
+|Qualities:| |
+|Constraints:| |
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
