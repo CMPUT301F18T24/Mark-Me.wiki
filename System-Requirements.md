@@ -10,7 +10,7 @@ To make it easier to understand the system, I created a concrete representation 
 ## Patient
 ### User Profile
 * Each patient has one user profile.
-* Each profile has a **unique user ID** (of at least 8 characters) and contact information consisting of a**email address** and a **phone number**.
+* Each profile has a **unique user ID** (of at least 8 characters) and contact information consisting of a **email address** and a **phone number**.
 * Each patient can edit their own profile.
 * The contact information corresponding to a username should be retrievable by patients or care providers. Note: This is only applicable whenever we list usernames. ie. We do not have to design an address book.
 
@@ -58,8 +58,6 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 * Patients can search for only their problems and records.
 * Care providers can search for only the problem and records of their patients.
  
-
-
 ## Records
 ### Record Details
 * Patient can add records to problems.
@@ -72,7 +70,7 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 **Quest**: The US 02.05.01 suggests that title is optional. Perhaps it would be best to ask which fields are mandatory? Additionally, it is not clearly stated that the description is optional,
 
 ### Consistency
-* The application should "remind" the user to consistently take photos.
+* When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
 * The reminder should be general to all problems.
 * The patient should be able to specify the frequency of this reminder.
 
@@ -104,11 +102,9 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 ...
 
 # WOW!...and also normal...factors.
-* Encryption
-* Search has an auto-correct/auto-fill feature. Possibly based off recent searches.
-* When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
-* Encourage the use of flash. (Not a wow factor, I have no place to put this.)
-* For a record, allow for the attachment of photos through the gallery.
-* For the notifications, there should be a custom reminder per problem, that is adjustable per problem.
-* Add stats to the app, including how many problems have not been viewed by the care provider.
-* Translate application to French.
+* W1: Encryption
+* W2: Search has an auto-correct/auto-fill feature. Possibly based off recent searches.
+* W3: For a record, allow for the attachment of photos through the gallery.
+* W4: For the notifications, there should be a custom reminder per problem, that is adjustable per problem.
+* W5: Add stats to the app: How many problems have not been viewed by the care provider?
+* W6: Translate application to French.
