@@ -410,7 +410,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:| PatientCareProviderSearchProblemRecordByKeywords (US 04.01.01)|
+|User Case Name:| SearchProblemRecordByKeywords (US 04.01.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| Actor specifies a set of keywords used to search for problems or records containing all keywords specified|
@@ -426,22 +426,37 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:| PatientCareProviderSearchProblemRecordByKeywordNearLocation (US 04.02.01)|
+|User Case Name:| SearchProblemRecordByKeywordNearGeoLocation (US 04.02.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| Actor specifies a set of keywords used to search for problems or records containing all keywords specified near a specified geolocation|
-|Trigger:| Actor selects search button in Problem List and chooses to specify a location|
-|Precondition:|Actor has selected search button in Problem list view and has specified keywords and location |
-|Postcondition:| Actor is presented with Problems and Records matching all keywords near specified location|
-|Basic Flow:| 1. Actor selects search button on Problem list <br> 2. System presents Actor with search box menu <br> 3. Actor enters keywords into the keyword section and confirms entry <br> 4. Actor clicks location button and is prompted by the system to choose a location <br> 5. Actor specifies location and confirms <br> 6. Actor confirms search <br> 7. System presents Actor with all Problems and Records matching the specified keywords that are near the specified location|
+|Trigger:| Actor selects search button in Problem List and chooses to specify a geolocation|
+|Precondition:|Actor has selected search button in Problem list view and has specified keywords and geolocation |
+|Postcondition:| Actor is presented with Problems and Records matching all keywords near specified geolocation|
+|Basic Flow:| 1. Actor selects search button on Problem list <br> 2. System presents Actor with search box menu <br> 3. Actor enters keywords into the keyword section and confirms entry <br> 4. Actor clicks geolocation button and is prompted by the system to choose a geolocation <br> 5. Actor specifies geolocation and confirms <br> 6. Actor confirms search <br> 7. System presents Actor with all Problems and Records matching the specified keywords that are near the specified geolocation|
 |Qualities:| 1. System will return relevant information in under 2 seconds <br> 2. System will attempt to autofill keywords for the Actor|
 |Constraints:||
-|Includes:||
-|Extends:| PatientCareProviderSearchProblemRecordByKeywords|
+|Includes:| PatientCareProviderSearchProblemRecordByKeywords|
+|Extends:||
 |Related Artifacts:||
 |Notes:||
 |Open Issues:||
 
+|User Case Name:| SearchProblemRecordByKeywordNearBodyLocation (US 04.03.01)|
+|---|---|
+|Participating Actors:|Patient, Care Provider|
+|Goal:| Actor specifies a set of keywords used to search for problems or records containing all keywords specified near a specified body-location|
+|Trigger:| Actor selects search button in Problem List and chooses to specify a body-location|
+|Precondition:|Actor has selected search button in Problem list view and has specified keywords and body-location |
+|Postcondition:| Actor is presented with Problems and Records matching all keywords near specified body-location|
+|Basic Flow:| 1. Actor selects search button on Problem list <br> 2. System presents Actor with search box menu <br> 3. Actor enters keywords into the keyword section and confirms entry <br> 4. Actor clicks body-location button and is prompted by the system to choose a body-location <br> 5. Actor specifies body-location and confirms <br> 6. Actor confirms search <br> 7. System presents Actor with all Problems and Records matching the specified keywords that are near the specified body-location|
+|Qualities:| 1. System will return relevant information in under 2 seconds <br> 2. System will attempt to autofill keywords for the Actor|
+|Constraints:||
+|Includes:| PatientCareProviderSearchProblemRecordByKeywords|
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
 
 |User Case Name:|PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
 |---|---|
