@@ -180,8 +180,9 @@
 |Trigger:|Patient presses the "create user profile button"|
 |Precondition:|Patient is not logged into any user profile|
 |Postcondition:|Patient is logged into their new user profile and can see the information corresponding to their user profile|
-|Basic Flow:| 1. Patient presses the "create user profile button" <br> 2. System prompts user to enter a userid as well as a password, email address, and phone number which will be associated to that userid <br> 3. User enters a userid, password, email address, and phone number <br> 4. System stores the new user profile information <br> 5. System automatically logs-in the patient and prompts him to home menu of the app.|
-|Qualities:||
+|Basic Flow:| 1. Patient presses the "create user profile button" <br> 2. System prompts user to enter a userid as well as a password, email address, and phone number which will be associated to that userid <br> 3. Patient enters a userid, password, email address, and phone number <br> 4. System verifies correctness of the Patient's input <br> 5. System stores the new user profile information <br> 6. System automatically logs-in the patient and prompts him to home menu of the app.|
+|Exceptions:| 3. User cancels creating new user profile <br> 3.1. System return to precondition state <br> <br>4. userid is less than 8 characters in length <br> 4.1. System notifies to user that character length is too short <br> 4.2. Patient accepts notification <br> 4.3. Go to 2 <br> <br> 4. userid is not unique <br> 4.1. System notifies to user that the userid is already taken <br> 4.2. Patient accepts notification <br> 4.3. Go to 2 |
+|Qualities:| Make the system enforce users to enter a correct email and phone number |
 |Constraints:|* userid has a minimum character length of 8 <br>* userid is unique|
 |Includes:||
 |Extends:||
