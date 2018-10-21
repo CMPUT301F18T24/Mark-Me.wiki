@@ -69,27 +69,29 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 
 **Quest**: The US 02.05.01 suggests that title is optional. Perhaps it would be best to ask which fields are mandatory? Additionally, it is not clearly stated that the description is optional,
 
-### Consistency
-* When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
-* The reminder should be general to all problems.
-* The patient should be able to specify the frequency of this reminder.
+### Adding photographs
+* Patients can (optionally) attach one or more photos to a record as further viewable details.
+* Only a maximum of 10 photos can be attached to a record.
+* Patients and care providers can view any photographs attached to a record.
+
+### W4: Update Consistency
+* Patient is reminded on a set interval to take a photo for a problem.
+* The patient should be able to specify the frequency of this reminder per problem.
 
 #### Geo-location and Maps
 * Patients can specify a geo-location for each record, found using a map.
 * Patients and care providers can view any location for a record, on a map.
 * Patients and care providers can see a map containing all records for a patient. (If that record has a location specified to it.)
 
-### Adding photographs
-* Patients can (optionally) attach one or more photos to a record as further viewable details.
-* Only a maximum of 10 photos can be attached to a record.
-* Patients and care providers can view any photographs attached to a record.
-
 ## Photos
 ### Taking photographs
 * Photos will be taken using the live camera.
 
+### Photograph Consistency
+* When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
+
 # System Performance Requirements
-### Photos
+### Photo Requirements
 * Each photo must have a max size of 64KB when stored in the cloud.
 **Quest**: It is undecided whether this will be accomplished through, compression, scaling, cropping or a combination of above.
 
