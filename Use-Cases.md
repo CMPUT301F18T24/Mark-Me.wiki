@@ -410,6 +410,38 @@ and try again |
 |Notes:||
 |Open Issues:||
 
+|User Case Name:| PatientCareProviderSearchesForProblemRecord|
+|---|---|
+|Participating Actors:|Patient, Care Provider|
+|Goal:| Actor searches for Problem or Record matching the Actor input|
+|Trigger:| Actor selects search button in Problem list screen|
+|Precondition:||
+|Postcondition:| Actor is presented with a list of all relevant Problems or Records matching input|
+|Basic Flow:| 1. Actor selects search button on Problem list <br> 2. System prompts actor with search box menu to enter keyword <br> 3. Actor inputs search keyword and confirms entry <br> 4. System presents Actor with matching Problem or Record results.|
+|Qualities:| 1. System will return relevant information in under 2 seconds <br> 2. System will attempt to autofill keywords for the Actor|
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:| PatientCareProviderSearchProblemRecordByKeywords (US 4.01.01)|
+|---|---|
+|Participating Actors:|Patient, Care Provider|
+|Goal:| Actor specifies a set of keywords used to search for problems or records containing all keywords specified|
+|Trigger:| Actor selects search button in Problem List|
+|Precondition:| Actor has selected search button in Problem list view and has specified keywords |
+|Postcondition:| Actor is presented with Problems and Records matching all keywords|
+|Basic Flow:| 1. Actor selects search button on Problem list <br> 2. System presents Actor with search box menu <br> 3. Actor enters multiple keywords into the keyword section and confirms entry <br> 4. System presents Actor with Problems and Record matching all keywords|
+|Qualities:| 1. System will return relevant information in under 2 seconds <br> 2. System will attempt to autofill keywords for the Actor|
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
 
 
 |User Case Name:|PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
