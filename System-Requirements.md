@@ -79,11 +79,13 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 * Patients and care providers can view any location for a record, on a map.
 * Patients and care providers can see a map containing all records for a patient. (If that record has a location specified to it.)
 
-## Photos
-### Photographs
+### Adding photographs
 * Patients can (optionally) attach one or more photos to a record as further viewable details.
 * Only a maximum of 10 photos can be attached to a record.
 * Patients and care providers can view any photographs attached to a record.
+
+## Photos
+### Taking photographs
 * Photos will be taken using the live camera.
 
 # System Performance Requirements
