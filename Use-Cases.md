@@ -427,3 +427,105 @@ and try again |
 |Related Artifacts:| |
 |Notes:|  |
 |Open Issues:|  |
+
+|User Case Name:|AppSyncsWithCloud (WF 1)|
+|---|---|
+|Participating Actors:|Patient, Care Provider(?)|
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+
+|User Case Name:|PatientCareProviderSearchesForProblem (WF 2)|
+|---|---|
+|Participating Actors:|Patient, Care Provider|
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+
+|User Case Name:|PatientAddsRecordPhotoThroughGallery (WF 3)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|SystemNotifiesPatientOnProblem (WF 4)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|PatientCareProviderViewsStats (WF 5)|
+|---|---|
+|Participating Actors:|Patient, Care Provider|
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|PatientCareProviderSelectFrenchMode (WF 6)|
+|---|---|
+|Participating Actors:|Patient, Care Provider|
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
