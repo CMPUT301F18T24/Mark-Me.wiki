@@ -55,7 +55,7 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 * Patients can search for only their problems and records.
 * Care providers can search for only the problem and records of their patients.
 
-### W2: Advanced searching
+### W2: Search history
 * The system remembers the last 3 searches.
 * The user can select any of the last 3 searches to search again.
  
