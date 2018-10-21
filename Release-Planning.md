@@ -1,24 +1,25 @@
 This page provides a quick insight into the timeline of feature releases for Project Part 4 and Project Part 5. The features are organized by milestones and are categorized by requirement types. Each element links to a system requirement in the "System Requirements" page to avoid the redundancy of information. 
 
-## Project Part 4 (...)
+## Project Part 4 (Tuesday, 20 November 2018)
 
-1. User Profile <- Patient
-2. Care Provider <- Care Provider
-3. Patient Assigned <- Care Provider
-4. Body locations <- Human Body
-5. Task basics (ie. Problem basics) <- Problems
-6. Searching <- Problems
-7. Record Details <- Records
+1. [User Profile](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#user-profile)
+2. [Care Provider](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#care-provider-1)
+3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned)
+4. [Body Locations](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-locations)
+5. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems)
+6. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching)
+7. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details)
 8. Geo-locations and Maps <- Records
-9. Adding Photographs <- Records
-10.  (Taking) Photographs <- Photos
-11. Photo Requirements <- System Performance Requirements
-12. Server (cloud) integration <- System Performance Requirements
-13. Encryption <- wow
-14. Attach photos from photo gallery <- wow
+9. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs)
+10. [Taking Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#taking-photographs)
+11. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements)
+12 [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency)
+13. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration)
+14. Encryption <- wow
+15. Attach photos from photo gallery <- wow
 
-## Project Part 5 (...)
+## Project Part 5 (Monday, 3 December 2018)
 
-1. Consistency <- Records
-2. Offline behavior <- System Performance Requirements
+1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency)
+2. [Offline Behavior](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#offline-behaviour)
 3. Search Auto-correct/Auto-fill <- wow
