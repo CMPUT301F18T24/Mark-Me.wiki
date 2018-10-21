@@ -377,6 +377,23 @@ and try again |
 |Notes:| |
 |Open Issues:| |
 
+|User Case Name:|CareProviderAddCommentPatientProblem(US 07.01.03)|
+|---|---|
+|Participating Actors:| Care Provider, Patient|
+|Goal:| As a Care Provider add a comment record to a Patient problem|
+|Trigger:| Care Provider selects button to add a comment record to a problem|
+|Precondition:| Care Provider has opened and is viewing a Patient problem|
+|Postcondition:| Care Provider adds a comment record to a Patient problem|
+|Basic Flow:| 1. Care Provider selects button add comment record to Patient problem <br> 2. System prompts Care Provider to enter comment text <br> 3. Care Provider confirms entry <br> 4. System saves comment record to Patient problem |
+|Exceptions:| 2. Comment longer than 300 characters <br> 2.1 System prompts Care Provider to retry character entry.|
+|Qualities:| |
+|Constraints:| Comment must be <= 300 characters|
+|Includes:| |
+|Extends:| |
+|Related Artifacts:| |
+|Notes:| |
+|Open Issues:| |
+
 |User Case Name:|PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
 |---|---|
 |Participating Actors:| Patient |
