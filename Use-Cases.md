@@ -190,52 +190,37 @@
 |Notes:|It is not a requirement for user profiles to have a password. However, it makes sense to associate a password to a user profile (in a security point of view).|
 |Open Issues:||
 
-|User Case Name:|<text goes between the pipes|
+|User Case Name:|PatientEditsContactInformation (US 03.02.01)|
 |---|---|
-|Participating Actors:||
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
+|Participating Actors:|Patient|
+|Goal:|Patients can modify the email address and phone number associated to their user profiles|
+|Trigger:|Patient clicks on the specific contact detail he wants to edit (ie. email text field or phone number text field)|
+|Precondition:|Patient has logged into his user profile and the System is displaying his contact information|
+|Postcondition:|System displays the new contact information|
+|Basic Flow:|1. Patient clicks on the desired contact detail he wants to edit <br> 2. System prompts user to edit the contact details with a virtual keyboard <br> 3. Patient enters and submits new contact detail <br> 4. System stores the new contact details and displays it|
+|Exceptions:|4. Contact details are invalid. <br> 4.1. System notifies the Patient that the contact details are invalid 4.2. Patient accepts the notification <br> 4.3. Go to 2|
+|Qualities:|Constrain keyboard inputs to only take valid character entries. For example, if the user wishes to edit the phone number, the virtual keyboard will only display numbers|
+|Constraints:|Any contact information such as the email and phone number, cannot be left blank.|
 |Includes:||
 |Extends:||
 |Related Artifacts:||
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|<text goes between the pipes|
+|User Case Name:|PatientCareProviderViewContactInformation (US 03.03.01)|
 |---|---|
-|Participating Actors:||
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
+|Participating Actors:|Patient, Care Provider|
+|Goal:|Patients and Care Providers can view the contact details of another Patient, given that their userid is visible|
+|Trigger:|User clicks on the userid of the patient they wish to view the contact details for|
+|Precondition:|Patient's userid must be visable|
+|Postcondition:|System displays the contact details of the desired patient|
+|Basic Flow:|1. Patient clicks on desired userid <br> 2. System queries for the contact information of the userid <br> 2. System displays the queried contact details|
+|Qualities:|Query results should feel immediate. For a rule of thumb, the System should display the results within 1 seconds after the user clicked on the userid|
 |Constraints:||
 |Includes:||
 |Extends:||
 |Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|<text goes between the pipes|
-|---|---|
-|Participating Actors:||
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
+|Notes:|A "User" refers to either the patient or the care provider who is using the app.|
 |Open Issues:||
 
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
