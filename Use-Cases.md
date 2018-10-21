@@ -394,6 +394,24 @@ and try again |
 |Notes:| |
 |Open Issues:| |
 
+|User Case Name:| CareProviderViewPatientsList (US 06.01.01)|
+|---|---|
+|Participating Actors:|Care Provider, Patient|
+|Goal:| As a Care Provider view a list of all Patients assigned to the Care Provider|
+|Trigger:| Care Provider presses button view Patient list|
+|Precondition:||
+|Postcondition:| Care Provider is presented with a list of all Patients assigned to them|
+|Basic Flow:| 1. Care Provider presses button to view Patient list <br> 2. System presents Care Provider with a list of all Patients assigned to them. |
+|Qualities:| System should be able to present a complete list of assigned patients in under one second|
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+
+
 |User Case Name:|PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
 |---|---|
 |Participating Actors:| Patient |
