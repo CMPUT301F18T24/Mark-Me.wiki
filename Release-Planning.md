@@ -15,11 +15,13 @@ This page provides a quick insight into the timeline of feature releases for Pro
 11. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements)
 12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency)
 13. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration)
-14. Encryption <- wow
-15. Attach photos from photo gallery <- wow
+14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption)
 
 ## Project Part 5 (Monday, 3 December 2018)
 
 1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency)
 2. [Offline Behavior](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#offline-behaviour)
-3. Search Auto-correct/Auto-fill <- wow
+3. [Search History](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w2-search-history)
+4. [Phone Gallery Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w3-phone-gallery-integration)
+5. [Basic Statistics](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w5-statistics)
+6. [French Language Pack](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w6-french-language-pack)
