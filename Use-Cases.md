@@ -173,7 +173,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientCreatesUserProfile (US 03.01.01)|
+|User Case Name:|PatientCreatesUserProfile (US 03.01.01, US 03.01.02, US 03.01.03)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|The user profile is used to help the system uniquely identify each Patient. Additionally, it is a method for the patient to share his contact information|
@@ -187,7 +187,7 @@
 |Includes:||
 |Extends:||
 |Related Artifacts:||
-|Notes:||
+|Notes:|It is not a requirement for user profiles to have a password. However, it makes sense to associate a password to a user profile (in a security point of view).|
 |Open Issues:||
 
 |User Case Name:|<text goes between the pipes|
