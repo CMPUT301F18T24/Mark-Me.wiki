@@ -105,14 +105,14 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientSpecifiesTitleAndCommentForRecord (02.04.01)|
+|User Case Name:|PatientSpecifiesTitleAndCommentForRecord (02.05.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient specifies a title and comment for a record|
 |Trigger:|Patient clicks the title/comment field on a record|
 |Precondition:|Patient is viewing the record that he wishes to associate a title and comment to|
 |Postcondition:|Record displays the title and comment given by the user|
-|Basic Flow:|1. Patient clicks on the title text field <br> 2. System displays keyboard input and prompts user to enter title <br> 3. User enters title into the text field <br> 4. System stores the new title for the record and displays it <br> 5. Patient clicks on comment text field. <br> 5. System displays keyboard input and prompts user to enter comment <br> 6. User enters comment into the text field <br> 7. System stores new comment for the record and displays it.|
+|Basic Flow:|1. Patient clicks on the title text field <br> 2. System displays keyboard input and prompts user to enter title <br> 3. User enters title into the text field <br> 4. System stores the new title for the record and displays it <br> 5. Patient clicks on comment text field. <br> 6. System displays keyboard input and prompts user to enter comment <br> 7. User enters comment into the text field <br> 8. System stores new comment for the record and displays it.|
 |Exceptions:||
 |Qualities:||
 |Constraints:||
@@ -120,7 +120,58 @@
 |Extends:||
 |Related Artifacts:||
 |Notes:||
-|Open Issues:|For consistency, we should perhaps limit the title length to 30 characters and comment length to 300 characters as per US 01.01.02 and US 01.01.03|
+|Open Issues:|For consistency, we should perhaps limit the title length to 30 characters and comment length to 300 characters as per US 01.01.02 and US 01.01.03?|
+
+|User Case Name:|CareProviderAddsNewCommentRecord (02.07.01)|
+|---|---|
+|Participating Actors:|Care Provider|
+|Goal:|Care Providers can add records to a patient's problem; however, these records only contain a comment field.|
+|Trigger:|Care Provider presses the "add comment record" button|
+|Precondition:|Care Provider is viewing the problem for which he would like to add a new comment record to.|
+|Postcondition:|A new record is displayed in the list of records for that problem|
+|Basic Flow:|1. Care Provider presses the "add comment record" button <br> 2. System displays an empty record and prompts Care Provider to type a comment for the record <br> 3. Care Provider types and submits a comment <br> 4. System creates a new record with the given comment and adds it to the list of records for the specified problem. |
+|Exceptions:|3. Care Provider cancels adding a new comment record<br> 3.1. System returns to the precondition state <br> <br> 3. Care Provider submits an empty comment <br> 3.1. System prompts user to submit a valid (non-empty) comment <br> 3.2. Go to 3|
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:|For consistency, perhaps we should limit the comment length to 300 characters as per US 01.01.02 and US 01.01.03?|
+
+|User Case Name:|PatientGetsExampleOfHowToTakePhoto (02.09.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:|An example is given to the Patient on how he should take his photo of the selected body-location. The goal is to achieve some level of consistency in all photos being taken.|
+|Trigger:|Patient presses the button for adding a new photo to the record|
+|Precondition:|Patient is viewing an existing record and has selected the body-location he will be taking a photo of|
+|Postcondition:|An example of how the photo should be taken is displayed|
+|Basic Flow:|1. Patient presses the button for adding a new photo to the record <br> 2. System prompts a live-camera with an overlay example of how he should line-up his body-location part <br>|
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|PatientViewRecordsAsSlideShow (02.10.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:|Patient can view the records in a animated slide show mode to help realize any evidence of an ailment|
+|Trigger:|Patient presses a play button|
+|Precondition:|Patient is viewing an existing problem with the list of records|
+|Postcondition:|Patient returns to the existing problem with the list of records|
+|Basic Flow:|1. Patient presses the play button <br> 2. System "pops" the record photo in a queue of photos and displays it <br> 3. Patient clicks on photo being displayed <br> 4. System discovers queue of photos is empty and returns to the original program flow with the existing problem and the list of records|
+|Exceptions:|1. No record photos exists <br> 1.1. Go to 4 <br><br> 4. System discovers that queue of photo is not empty <br> 4.1. Go to 2 |
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
 
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
