@@ -107,7 +107,8 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 * Encryption
 * Search has an auto-correct/auto-fill feature. Possibly based off recent searches.
 * When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
-* When taking photos, a light sensor will detect the lighting conditions to ensure an optimal photo is taken. (Or we could encourage the usage of flash.)
+* Encourage the use of flash. (Not a wow factor, I have no place to put this.)
 * For a record, allow for the attachment of photos through the gallery.
 * For the notifications, there should be a custom reminder per problem, that is adjustable per problem.
-* Add stats to the app, how many problems have not been viewed by the care provider. 
+* Add stats to the app, including how many problems have not been viewed by the care provider.
+* Translate application to French.
