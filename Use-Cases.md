@@ -173,6 +173,70 @@
 |Notes:||
 |Open Issues:||
 
+|User Case Name:|PatientCreatesUserProfile (US 03.01.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:|The user profile is used to help the system uniquely identify each Patient. Additionally, it is a method for the patient to share his contact information|
+|Trigger:|Patient presses the "create user profile button"|
+|Precondition:|Patient is not logged into any user profile|
+|Postcondition:|Patient is logged into their new user profile and can see the information corresponding to their user profile|
+|Basic Flow:| 1. Patient presses the "create user profile button" <br> 2. System prompts user to enter a userid as well as a password, email address, and phone number which will be associated to that userid <br> 3. User enters a userid, password, email address, and phone number <br> 4. System stores the new user profile information <br> 5. System automatically logs-in the patient and prompts him to home menu of the app.|
+|Qualities:||
+|Constraints:|* userid has a minimum character length of 8 <br>* userid is unique|
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|<text goes between the pipes|
+|---|---|
+|Participating Actors:||
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|<text goes between the pipes|
+|---|---|
+|Participating Actors:||
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|<text goes between the pipes|
+|---|---|
+|Participating Actors:||
+|Goal:||
+|Trigger:||
+|Precondition:||
+|Postcondition:||
+|Basic Flow:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
