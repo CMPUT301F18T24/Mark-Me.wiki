@@ -52,11 +52,12 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
    1. Contain all keywords or,
    2. Are "near" a particular geo-location or,
    3. Are "near" a particular body location.
-
-**Quest**: We need to define, what is "near".
-
 * Patients can search for only their problems and records.
 * Care providers can search for only the problem and records of their patients.
+
+### W2: Advanced searching
+* The system remembers the last 3 searches.
+* The user can select any of the last 3 searches to search again.
  
 ## Records
 ### Record Details
@@ -70,9 +71,12 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 **Quest**: The US 02.05.01 suggests that title is optional. Perhaps it would be best to ask which fields are mandatory? Additionally, it is not clearly stated that the description is optional,
 
 ### Adding photographs
-* Patients can (optionally) attach one or more photos to a record as further viewable details.
+* Patients can (optionally) attach one or more photos to a record as further view-able details.
 * Only a maximum of 10 photos can be attached to a record.
 * Patients and care providers can view any photographs attached to a record.
+
+### W3: Phone gallery integration
+* Patient can add a photo to a record from the image gallery.
 
 ### W4: Update Consistency
 * Patient is reminded on a set interval to take a photo for a problem.
@@ -90,6 +94,10 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 ### Photograph Consistency
 * When taking photos, an overlay of the previous image is shown to help take photos in a consistent orientation.
 
+## Dashboard
+### W5: Statistics
+* Patient can see how many of their problems have not been viewed by a care provider.
+ 
 # System Performance Requirements
 ### Photo Requirements
 * Each photo must have a max size of 64KB when stored in the cloud.
@@ -98,14 +106,21 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 ### Server (cloud) integration
 * Store information in online database.
  
-### Offline behaviour
+### Offline behavior
 * Patient can add/edit their problems and records offline.
 * Changes should synchronize to the online database when the patient is online.
+
+### W1: Encryption
+* Any data stored online is encrypted with a modern strong encryption algorithm. 
+* The private key is stored on the user's phone.
+
+### W6: French Language Pack
+* The entire application is translated to French.
 
 ### Minimum requirements?
 ...
 
-# WOW!...and also normal...factors.
+# WOW!...factors.
 * W1: Encryption
 * W2: Search has an auto-correct/auto-fill feature. Possibly based off recent searches.
 * W3: For a record, allow for the attachment of photos through the gallery.
