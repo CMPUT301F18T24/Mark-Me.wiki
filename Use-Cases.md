@@ -497,12 +497,12 @@ and try again |
 
 |User Case Name:|AppSyncsWithCloud (WF 1)|
 |---|---|
-|Participating Actors:|Patient, Care Provider(?)|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
+|Participating Actors:|System, Cloud|
+|Goal:|Whenever the app syncs the Patient's problems and its related records, the system first encrypts the content before delivering it to the cloud.|
+|Trigger:|System detects that a sync is possible.|
+|Precondition:|New content is available to sync into the cloud|
+|Postcondition:|New content exists in the cloud in a encrypted format|
+|Basic Flow:|1. System detects that new content is available to sync <br> 2. System encrypts new content <br> 3. System delivers encrypted content to the cloud <br> 4. Cloud receives encrypted content.|
 |Exceptions:||
 |Qualities:||
 |Constraints:||
@@ -514,30 +514,30 @@ and try again |
 |User Case Name:|PatientCareProviderSearchesForProblem (WF 2)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
+|Goal:|The system consists of a smart search to improve query results for the user when they search for a problem or record.|
+|Trigger:|User clicks on the search text field.|
+|Precondition:|A search text field is visible on the screen|
+|Postcondition:|Query results are displayed on the screen.|
+|Basic Flow:|1. User clicks on the search text field <br> 2. System prompts user to type problem/record title he wishes to query by displaying a virtual keyboard <br> 3. User types problem/record title he wishes to query <br> 4. As user is typing, System continuously makes quick queries <br> 5. System displays these quick query results as recommendations to the user <br> 6. User clicks on recommendation <br> 7. System displays the problem/record which corresponds to the recommendation that the user clicked on |
 |Exceptions:||
 |Qualities:||
 |Constraints:||
 |Includes:||
 |Extends:||
 |Related Artifacts:||
-|Notes:||
+|Notes:|"User" to refers to either the patient or the care provider who is trying to search.|
 |Open Issues:||
 
 
 |User Case Name:|PatientAddsRecordPhotoThroughGallery (WF 3)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Exceptions:||
+|Goal:|Rather than taking a live photo (which is the default), the patient can choose to upload an already existing photo in his phone's gallery|
+|Trigger:|Patient presses the "upload from gallery" button|
+|Precondition:|Patient has a photo in his gallery which he would like to upload. Patient is currently viewing some sort of "add photo" menu within the app.|
+|Postcondition:|It is clearly evident to the patient that his photo has been uploaded to the app.|
+|Basic Flow:|1. Patient presses the "upload from gallery" button <br> 2. System displays a browsing menu within the Gallery directory of the Android <br> 3. System prompts user to select the desired photo from the gallery <br> 4. User selects the desired photo from the gallery <br> 5. System uploads selected photo to the app <br> 6. System displays the uploaded photo within the app|
+|Exceptions:|4. User cancels uploading photo <br> 4.1. System returns to the precondition state (original program flow)|
 |Qualities:||
 |Constraints:||
 |Includes:||
@@ -549,11 +549,11 @@ and try again |
 |User Case Name:|SystemNotifiesPatientOnProblem (WF 4)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
+|Goal:|It is expected that the patient will be forgetful. As such, the app will regularly notify the patient to take record photos for the problems he subscribed to.|
+|Trigger:|System detects that the next notification period has has started.|
+|Precondition:|The patient has "subscribed" to the problem he wishes to be notified for.|
+|Postcondition:|The patient is adding a new record for the notified problem.|
+|Basic Flow:|1. System notifies user that the patient should add a new record to the problem <br> 2. Patient accepts the notification <br> 3. System opens the app and prompts user to add a new record to the subscribed problem <br> 4. Patient adds new record to the problem <br> 5. System stores new record to problem and rescedules the next notification|
 |Exceptions:||
 |Qualities:||
 |Constraints:||
@@ -566,11 +566,11 @@ and try again |
 |User Case Name:|PatientCareProviderViewsStats (WF 5)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
+|Goal:|Patients and Care Providers can view some the basic statistic regarding a problem.|
+|Trigger:|User presses the "View Statistic" button.|
+|Precondition:|"View Statistic" button is visible.|
+|Postcondition:|System displays the statistics of a problem.|
+|Basic Flow:|1. User presses the "View Statistic" button <br> 2. System calculates the statistic of a given problem <br> 3. System displays the statistics of the problem|
 |Exceptions:||
 |Qualities:||
 |Constraints:||
@@ -583,11 +583,11 @@ and try again |
 |User Case Name:|PatientCareProviderSelectFrenchMode (WF 6)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
+|Goal:|Since this app is used in Canada, bilingual (English and French) support is recommended.|
+|Trigger:|User changes the language from English to French and confirms this setting.|
+|Precondition:|The user is not currently using French as the default language and in the settings section of the app.|
+|Postcondition:|The system displays internal UI text in French.|
+|Basic Flow:|1. User changes language from English to French in settings <br> 2. User confirms changes in settings <br> 3. System changes mode from Enlgish to French <br> 4. From now on (and until these settings are reverted, the System displays all its internal text in French|
 |Exceptions:||
 |Qualities:||
 |Constraints:||
