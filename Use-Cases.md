@@ -15,7 +15,7 @@
 |Open Issues:||
 
 
-|User Case Name:|PatientCreatesNewProblem (US 01.01.01, US 01.01.02, US 01.01.03)|
+|User Case Name:|1. PatientCreatesNewProblem (US 01.01.01, US 01.01.02, US 01.01.03)|
 |---|---|        
 |Participating Actors:|Patient|
 |Goal:| Record a new problem|
@@ -26,7 +26,7 @@
 |Exceptions:| 2. Patient enters title > 30 characters or description > 300 characters. <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
 |Constraints:| Title must be <= 30 characters, description must be <= 300 characters|
 
-|User Case Name:|PatientDeleteProblem (US 01.04.01)|
+|User Case Name:|2. PatientDeleteProblem (US 01.04.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Delete an existing Problem|
@@ -35,7 +35,7 @@
 |Postcondition:|Problem is deleted.|
 |Basic Flow:|1. Patient is prompted by the System to confirm deletion. <br> 2. Patient presses confirm. <br> 3. System removes the problem and all dependent records, body locations and notifications from storage.|
 
-|User Case Name:|PatientEditsAProblems (US 01.03.01, US 01.01.02, US 01.01.03)|
+|User Case Name:|3. PatientEditsAProblems (US 01.03.01, US 01.01.02, US 01.01.03)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Edit a problem.|
@@ -46,7 +46,7 @@
 |Exceptions:| 2. If user enters title > 30 characters or description > 300 characters. <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
 |Constraints:| Title must be <= 30 characters, description must be <= 300 characters|
 
-|User Case Name:|PatientViewsListOfProblems (US 01.02.01)|
+|User Case Name:|4. PatientViewsListOfProblems (US 01.02.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|View a list of the Patient’s problems.|
@@ -56,7 +56,7 @@
 |Basic Flow:|1. The system displays a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
-|User Case Name:|PatientCreatesRecordForAProblem (US 01.05.01, 02.02.01, 02.08.01)|
+|User Case Name:|5. PatientCreatesRecordForAProblem (US 01.05.01, 02.02.01, 02.08.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Create and add a new Record to an existing Problem|
@@ -72,7 +72,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientCareProviderViewRecordOfProblem (US 02.01.01)|
+|User Case Name:|6. PatientCareProviderViewRecordOfProblem (US 02.01.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:|A list of Records for a given problem is presented to the Actor|
@@ -89,7 +89,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientSpecifiesBodyLocationForRecord (02.04.01)|
+|User Case Name:|7. PatientSpecifiesBodyLocationForRecord (02.04.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient specifies a body-location for a Record|
@@ -105,7 +105,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientSpecifiesTitleAndCommentForRecord (02.05.01)|
+|User Case Name:|8. PatientSpecifiesTitleAndCommentForRecord (02.05.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient specifies a title and comment for a record|
@@ -122,7 +122,7 @@
 |Notes:||
 |Open Issues:|For consistency, we should perhaps limit the title length to 30 characters and comment length to 300 characters as per US 01.01.02 and US 01.01.03?|
 
-|User Case Name:|CareProviderAddsNewCommentRecord (02.07.01)|
+|User Case Name:|9. CareProviderAddsNewCommentRecord (02.07.01)|
 |---|---|
 |Participating Actors:|Care Provider|
 |Goal:|Care Providers can add records to a patient's problem; however, these records only contain a comment field.|
@@ -139,7 +139,7 @@
 |Notes:||
 |Open Issues:|For consistency, perhaps we should limit the comment length to 300 characters as per US 01.01.02 and US 01.01.03?|
 
-|User Case Name:|PatientGetsExampleOfHowToTakePhoto (02.09.01)|
+|User Case Name:|10. PatientGetsExampleOfHowToTakePhoto (02.09.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|An example is given to the Patient on how he should take his photo of the selected body-location. The goal is to achieve some level of consistency in all photos being taken.|
@@ -156,7 +156,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientViewRecordsAsSlideShow (02.10.01)|
+|User Case Name:|11. PatientViewRecordsAsSlideShow (02.10.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient can view the records in a animated slide show mode to help realize any evidence of an ailment|
@@ -173,7 +173,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientCreatesUserProfile (US 03.01.01, US 03.01.02, US 03.01.03)|
+|User Case Name:|12. PatientCreatesUserProfile (US 03.01.01, US 03.01.02, US 03.01.03)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|The user profile is used to help the system uniquely identify each Patient. Additionally, it is a method for the patient to share his contact information|
@@ -190,7 +190,7 @@
 |Notes:|It is not a requirement for user profiles to have a password. However, it makes sense to associate a password to a user profile (in a security point of view).|
 |Open Issues:||
 
-|User Case Name:|PatientEditsContactInformation (US 03.02.01)|
+|User Case Name:|13. PatientEditsContactInformation (US 03.02.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patients can modify the email address and phone number associated to their user profiles|
@@ -207,7 +207,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientCareProviderViewContactInformation (US 03.03.01)|
+|User Case Name:|14. PatientCareProviderViewContactInformation (US 03.03.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:|Patients and Care Providers can view the contact details of another Patient, given that their userid is visible|
@@ -223,7 +223,7 @@
 |Notes:|A "User" refers to either the patient or the care provider who is using the app.|
 |Open Issues:||
 
-|User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
+|User Case Name:|15. PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Attach a photo to a record|
@@ -240,7 +240,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientCareProviderViewRecordPhoto (US 09.02.01, 09.03.01)|
+|User Case Name:|16. PatientCareProviderViewRecordPhoto (US 09.02.01, 09.03.01)|
 |---|---|
 |Participating Actors:| Patient, Care Provider|
 |Goal:| View a photo attached to a problem record|
@@ -257,7 +257,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientAddRecordGeoLocation (US 02.03.01, US 10.01.01)|
+|User Case Name:|17. PatientAddRecordGeoLocation (US 02.03.01, US 10.01.01)|
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Patient adds a geo locations to some record|
@@ -274,7 +274,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientProviderViewRecordLocation (US 10.02.01)|
+|User Case Name:|18. PatientProviderViewRecordLocation (US 10.02.01)|
 |---|---|
 |Participating Actors:| Patient, Care Provider|
 |Goal:| View the location of a record attached to a problem|
@@ -291,7 +291,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientProviderViewAllRecordLocations (US 10.03.01)|
+|User Case Name:|19. PatientProviderViewAllRecordLocations (US 10.03.01)|
 |---|---|
 |Participating Actors:| Patient, Care Provider|
 |Goal:| View all locations of records of which the patient has locations|
@@ -308,7 +308,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientEditProblemRecordOffline(US 08.01.01)|
+|User Case Name:|20. PatientEditProblemRecordOffline(US 08.01.01)|
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Edit existing problem while offline|
@@ -325,7 +325,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|PatientAddProblemRecordOffline(US 08.01.01)|
+|User Case Name:|21. PatientAddProblemRecordOffline(US 08.01.01)|
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Add new problem or problem record while offline|
@@ -342,7 +342,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|CareProviderAddPatient(US 07.01.01)|
+|User Case Name:|22. CareProviderAddPatient(US 07.01.01)|
 |---|---|
 |Participating Actors:| Care Provider, Patient|
 |Goal:| Add assigned Patient to Care Provider|
@@ -359,7 +359,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|CareProviderBrowsePatientProblems(US 07.01.02)|
+|User Case Name:|23. CareProviderBrowsePatientProblems(US 07.01.02)|
 |---|---|
 |Participating Actors:| Care Provider, Patient|
 |Goal:| Add assigned patient to Care Provider|
@@ -377,7 +377,7 @@ and try again |
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|CareProviderAddCommentPatientProblem(US 07.01.03)|
+|User Case Name:|24. CareProviderAddCommentPatientProblem(US 07.01.03)|
 |---|---|
 |Participating Actors:| Care Provider, Patient|
 |Goal:| As a Care Provider add a comment record to a Patient problem|
@@ -394,7 +394,7 @@ and try again |
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:| CareProviderViewPatientsList (US 06.01.01)|
+|User Case Name:|25. CareProviderViewPatientsList (US 06.01.01)|
 |---|---|
 |Participating Actors:|Care Provider, Patient|
 |Goal:| As a Care Provider view a list of all Patients assigned to the Care Provider|
@@ -410,7 +410,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:| SearchProblemRecordByKeywords (US 04.01.01)|
+|User Case Name:|26. SearchProblemRecordByKeywords (US 04.01.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| Actor specifies a set of keywords used to search for problems or records containing all keywords specified|
@@ -426,7 +426,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:| SearchProblemRecordByKeywordNearGeoLocation (US 04.02.01)|
+|User Case Name:|27. SearchProblemRecordByKeywordNearGeoLocation (US 04.02.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| Actor specifies a set of keywords used to search for problems or records containing all keywords specified near a specified geolocation|
@@ -442,7 +442,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:| SearchProblemRecordByKeywordNearBodyLocation (US 04.03.01)|
+|User Case Name:|28. SearchProblemRecordByKeywordNearBodyLocation (US 04.03.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| Actor specifies a set of keywords used to search for problems or records containing all keywords specified near a specified body-location|
@@ -458,7 +458,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
+|User Case Name:|29. PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Patient can upload photos of his body |
@@ -475,7 +475,7 @@ and try again |
 |Notes:|  |
 |Open Issues:|  |
 
-|User Case Name:|PatientSelectsBodyLocation (US 11.02.01) |
+|User Case Name:|30. PatientSelectsBodyLocation (US 11.02.01) |
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Patient can reference a location on his body using his body-location photos |
@@ -492,7 +492,7 @@ and try again |
 |Notes:|  |
 |Open Issues:|  |
 
-|User Case Name:|PatientViewsBodyLocation (US 11.04.01) |
+|User Case Name:|31. PatientViewsBodyLocation (US 11.04.01) |
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Patient can see how a body-location point correlates to the body-location photo |
@@ -509,7 +509,7 @@ and try again |
 |Notes:|  |
 |Open Issues:|  |
 
-|User Case Name:|AppSyncsWithCloud (WF 1)|
+|User Case Name:|32. AppSyncsWithCloud (WF 1)|
 |---|---|
 |Participating Actors:|System, Cloud|
 |Goal:|Whenever the app syncs the Patient's problems and its related records, the system first encrypts the content before delivering it to the cloud.|
@@ -525,7 +525,7 @@ and try again |
 |Related Artifacts:||
 |Notes:||
 
-|User Case Name:|PatientCareProviderSearchesForProblem (WF 2)|
+|User Case Name:|33. PatientCareProviderSearchesForProblem (WF 2)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:|The system consists of a smart search to improve query results for the user when they search for a problem or record.|
@@ -543,7 +543,7 @@ and try again |
 |Open Issues:||
 
 
-|User Case Name:|PatientAddsRecordPhotoThroughGallery (WF 3)|
+|User Case Name:|34. PatientAddsRecordPhotoThroughGallery (WF 3)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Rather than taking a live photo (which is the default), the patient can choose to upload an already existing photo in his phone's gallery|
@@ -560,7 +560,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|SystemNotifiesPatientOnProblem (WF 4)|
+|User Case Name:|35. SystemNotifiesPatientOnProblem (WF 4)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|It is expected that the patient will be forgetful. As such, the app will regularly notify the patient to take record photos for the problems he subscribed to.|
@@ -577,7 +577,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientCareProviderViewsStats (WF 5)|
+|User Case Name:|36. PatientCareProviderViewsStats (WF 5)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:|Patients and Care Providers can view some the basic statistic regarding a problem.|
@@ -594,7 +594,7 @@ and try again |
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|PatientCareProviderSelectFrenchMode (WF 6)|
+|User Case Name:|37. PatientCareProviderSelectFrenchMode (WF 6)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:|Since this app is used in Canada, bilingual (English and French) support is recommended.|
