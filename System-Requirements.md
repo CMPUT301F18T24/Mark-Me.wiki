@@ -36,12 +36,12 @@ Note: This requirement was introduced from forum discussion feedback.
 ## Problems
 ### Task basics (ie. problems)
 * (US 01.01.01) Patients can record new problems.
-* (US 01.01.01) Problems include the following information: Title, date started and a brief description 
+* (US 01.01.01) Problems include the following information: Title, date started and a brief description
   1. (US 01.02.01) Titles have a maximum length of 30 characters.
   2. (US 01.03.01) Descriptions have a maximum length of 300 characters.
-* (US 01.02.01) Patients can view a list of their problems. 
+* (US 01.02.01) Patients can view a list of their problems.
   1. Each list item will have a title, date and number of records.
-* (US 01.03.01) Patients can edit the details associated with a problem. 
+* (US 01.03.01) Patients can edit the details associated with a problem.
 * (US 01.04.01) Patients can delete problems.
 * (US 01.05.01) Patients can add records to a problem. (See records.)
 
@@ -58,11 +58,10 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 ### W2: Search history
 * The system remembers the last 3 searches.
 * The user can select any of the last 3 searches to search again.
- 
+
 ## Records
 ### Record Details
 * Patient can add records to problems.
-* Patients can record all 
 * Patient and care provider can view all information for a record.
 * Care provider can add a new comment to the problem.
 * Records will include the following information: Title, time-stamp and optional description, photo, geo-location, body location, and comment.
@@ -97,7 +96,7 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 ## Dashboard
 ### W5: Statistics
 * Patient can see how many of their problems have not been viewed by a care provider.
- 
+
 # System Performance Requirements
 ### Photo Requirements
 * Each photo must have a max size of 64KB when stored in the cloud.
@@ -105,13 +104,13 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 
 ### Server (cloud) integration
 * Store information in online database.
- 
+
 ### Offline behavior
 * Patient can add/edit their problems and records offline.
 * Changes should synchronize to the online database when the patient is online.
 
 ### W1: Encryption
-* Any data stored online is encrypted with a modern strong encryption algorithm. 
+* Any data stored online is encrypted with a modern strong encryption algorithm.
 * The private key is stored on the user's phone.
 
 ### W6: French Language Pack
