@@ -14,7 +14,7 @@
 |Participating Actors:|Patient|
 |Goal:|Delete an existing Problem|
 |Trigger:|Patient presses the button to delete a problem|
-|Precondition:| Patient must have at least an existing Problem|
+|Precondition:| The problem must exist.|
 |Postcondition:|Problem is deleted.|
 |Basic Flow:|1. Patient is prompted by the System to confirm deletion. <br> 2. Patient presses confirm. <br> 3. System removes the problem and all dependent records, body locations and notifications from storage.|
 
@@ -43,13 +43,13 @@
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Create and add a new Record to an existing Problem|
-|Trigger:|Patient presses a button which signifies to "create a new record"|
-|Precondition:|The Problem that will be linked to the record must already exist and is visible to the Patient|
+|Trigger:|Patient presses a button create a new record.|
+|Precondition:|The Problem that will be linked to the record must already exist and is visible to the Patient.|
 |Postcondition:|New Record is added to the existing Problem|
 |Basic Flow:|1. Patient selects the problem that will contain the new record. <br> 2. Patient presses the button to create a new record <br> 3. System appends a new record to the selected Problem and associates a timestamp to the Record <br> 4. System displays empty, modifiable, record to Patient <br> 5. Patient modify's empty record and confirms input <br> 6. System saves record data|
 |Qualities:||
 |Constraints:||
-|Includes:||
+|Includes:|PatientSpecifiesBodyLocationForRecord (02.04.01), PatientSpecifiesTitleAndCommentForRecord (02.05.01)|
 |Extends:||
 |Related Artifacts:||
 |Notes:||
@@ -62,7 +62,7 @@
 |Trigger:|Selecting and opening problem of the Patient|
 |Precondition:|The Actor is currently viewing a list of problems.|
 |Postcondition:|A list of Records for the given Problem is displayed|
-|Basic Flow:|1. User selects a problem from the list of problems <br> 2. System queries all records associated to the Problem <br> 3. System displays each record using its title, description, photo, "etc"|
+|Basic Flow:|1. User selects a problem from the list of problems <br> 2. System queries all records associated to the Problem <br> 3. System displays each record using its title, description, photo, etc.|
 |Exception:|2. System does not find any records associated to the problem <br> 2.1. System displays an empty list and notifies the user that no records exists|
 |Qualities:||
 |Constraints:||
@@ -75,10 +75,10 @@
 |User Case Name:|7. PatientSpecifiesBodyLocationForRecord (02.04.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Patient specifies a body-location for a Record|
-|Trigger:|Patient clicks the body-location field on a Record|
-|Precondition:|Patient is viewing the record that they wish to associate a body-location to|
-|Postcondition:|Record displays the body-location that was selected by the user|
+|Goal:|Patient specifies a body-location for a Record.|
+|Trigger:|Patient clicks the body-location field on a Record.|
+|Precondition:|Patient is viewing the record that they wish to associate a body-location.|
+|Postcondition:|Record displays the body-location that was selected by the user.|
 |Basic Flow:|1. Patient clicks on the body-location field <br> 2. System displays all the body-locations and prompts Patient to select a body-location <br> 3. Patient selects body-location <br> 4. System stores the new body-location to the record and displays it|
 |Qualities:||
 |Constraints:||
