@@ -105,17 +105,17 @@
 |Notes:||
 |Open Issues:|For consistency, we should perhaps limit the title length to 30 characters and comment length to 300 characters as per US 01.01.02 and US 01.01.03?|
 
-|User Case Name:|9. CareProviderAddsNewCommentRecord (02.07.01)|
+|User Case Name:|9. CareProviderAddCommentRecordPatientProblem (02.07.01, 07.01.03)|
 |---|---|
 |Participating Actors:|Care Provider|
 |Goal:|Care Provider adds a comment record to a patient problem.|
-|Trigger:|Care Provider presses the button to add a comment record.|
+|Trigger:|Care Provider presses the button to add a comment record to a patient's problem.|
 |Precondition:|Care Provider is viewing a patient's problem.|
-|Postcondition:|A new record is displayed in the list of records for that problem.|
+|Postcondition:|Care Provider adds a comment record to a patient problem.|
 |Basic Flow:|1. Care Provider presses the button to add a comment record. <br> 2. System displays an empty record and prompts Care Provider to type a comment for the record. <br> 3. Care Provider submits a comment. <br> 4. System creates a new record with the given comment and adds it to the list of records for the specified problem.|
 |Exceptions:|3. Care Provider cancels adding a new comment record. <br> 3.1. System returns to the precondition state. <br> <br> 3. Care Provider submits an empty comment. <br> 3.1. System prompts user to submit a valid (non-empty) comment. <br> 3.2. Go to 3|
 |Qualities:||
-|Constraints:||
+|Constraints:| Comment must be <= 300 characters |
 |Includes:|PatientSpecifiesTitleOrCommentForRecord (02.05.01)|
 |Extends:||
 |Related Artifacts:||
@@ -360,24 +360,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|24. CareProviderAddCommentPatientProblem(US 07.01.03)|
-|---|---|
-|Participating Actors:| Care Provider, Patient|
-|Goal:| Care Providers adds a comment record to a patient problem.|
-|Trigger:| Care Provider selects a button to add a comment record to a problem.|
-|Precondition:| Care Provider has opened and is viewing a Patient problem.|
-|Postcondition:| Care Provider adds a comment record to a Patient problem.|
-|Basic Flow:| 1. Care Provider selects button add comment record to Patient problem. <br> 2. System prompts Care Provider to enter comment text. <br> 3. Care Provider confirms entry. <br> 4. System saves comment record to Patient problem |
-|Exceptions:| 2. Comment longer than 300 characters <br> 2.1 System prompts Care Provider to retry character entry.|
-|Qualities:| |
-|Constraints:| Comment must be <= 300 characters|
-|Includes:|PatientSpecifiesTitleOrCommentForRecord (02.05.01)|
-|Extends:| |
-|Related Artifacts:| |
-|Notes:| |
-|Open Issues:| |
-
-|User Case Name:|25. CareProviderViewsPatientsList (US 06.01.01)|
+|User Case Name:|24. CareProviderViewsPatientsList (US 06.01.01)|
 |---|---|
 |Participating Actors:|Care Provider, Patient|
 |Goal:| Care Provider views a list of their Patients|
@@ -393,7 +376,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|26. SearchProblemOrRecordsByKeywords (US 04.01.01)|
+|User Case Name:|25. SearchProblemOrRecordsByKeywords (US 04.01.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| User specifies a set of keywords to search for problems or records and is presented with all records or problems matching all specified keywords.|
@@ -409,7 +392,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|27. SearchProblemOrRecordByKeywordNearGeoLocation (US 04.02.01)|
+|User Case Name:|26. SearchProblemOrRecordByKeywordNearGeoLocation (US 04.02.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| User specifies a set of keywords and chooses a geo-location to search for problems or records and is presented with all records or problems containing all keywords specified and near the specified geo-location.|
@@ -425,7 +408,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|28. SearchProblemOrRecordByKeywordNearBodyLocation (US 04.03.01)|
+|User Case Name:|27. SearchProblemOrRecordByKeywordNearBodyLocation (US 04.03.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| User specifies a set of keywords and a body-location used to search for problems or records and is presented with all records or problems containing all keywords specified and near the specified body-location.|
@@ -441,7 +424,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|29. PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
+|User Case Name:|28. PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Patient uploads photos of their body |
@@ -458,7 +441,7 @@
 |Notes:|  |
 |Open Issues:|  |
 
-|User Case Name:|30. PatientSelectsBodyLocation (US 11.02.01, US 11.04.01) |
+|User Case Name:|29. PatientSelectsBodyLocation (US 11.02.01, US 11.04.01) |
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Patient references a location on their body using their body-location photos. |
@@ -475,7 +458,7 @@
 |Notes:|  |
 |Open Issues:|  |
 
-|User Case Name:|31. AppSyncsWithCloud (WF 1)|
+|User Case Name:|30. AppSyncsWithCloud (WF 1)|
 |---|---|
 |Participating Actors:|System, Cloud|
 |Goal:| System encrypts data being delivered to the cloud.|
@@ -491,7 +474,7 @@
 |Related Artifacts:||
 |Notes:||
 
-|User Case Name:|32. PatientCareProviderSearchesForProblem (WF 2)|
+|User Case Name:|31. PatientCareProviderSearchesForProblem (WF 2)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| The System displays the most 3 recent searches when performing a search operation|
@@ -509,7 +492,7 @@
 |Open Issues:||
 
 
-|User Case Name:|33. PatientAddsRecordPhotoThroughGallery (WF 3)|
+|User Case Name:|32. PatientAddsRecordPhotoThroughGallery (WF 3)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient uploads a problem record photo from their phone gallery rather than the live camera|
@@ -526,7 +509,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|34. SystemNotifiesPatientOnProblem (WF 4)|
+|User Case Name:|33. SystemNotifiesPatientOnProblem (WF 4)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:| System notifies the patient when it is time to make an update to a problem|
@@ -543,7 +526,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|35. PatientCareProviderViewsStats (WF 5)|
+|User Case Name:|34. PatientCareProviderViewsStats (WF 5)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patients views some basic statistics regarding a problem.|
@@ -560,7 +543,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|36. PatientCareProviderSelectLanguageMode (WF 6)|
+|User Case Name:|35. PatientCareProviderSelectLanguageMode (WF 6)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| The System text is translated entirely to French|

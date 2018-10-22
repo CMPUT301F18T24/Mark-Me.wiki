@@ -4,7 +4,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 ## Project Part 4 (Tuesday, 20 November 2018)
 
-##Critical/Risky/Hard (Will be Started Early)
+### Critical/Risky/Hard (Will be Started Early)
 
 1. [User Profile](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#user-profile)
 2. [Care Provider](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#care-provider-1)
@@ -13,7 +13,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs)
 6. [Taking Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#taking-photographs)
 
-##Semi-Critical/Medium Difficulty (Can be Started Mid-Way)
+### Semi-Critical/Medium Difficulty (Can be Started Mid-Way)
 
 7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems)
 8. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details)
@@ -21,7 +21,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps)
 11. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements)
 
-##Less-Critical/Easy Difficulty (Can be Started Closer to Deadline)
+### Less-Critical/Easy Difficulty (Can be Started Closer to Deadline)
 
 12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency)
 13. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration)
@@ -30,13 +30,13 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 ## Project Part 5 (Monday, 3 December 2018)
 
-##Prioritized Implementations
+### Prioritized Implementations
 
 1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency)
 2. [Offline Behavior](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#offline-behaviour)
 3. [Search History](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w2-search-history)
 
-##Less-Likely/Stretch Goals
+### Less-Likely/Stretch Goals
 
 4. [Phone Gallery Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w3-phone-gallery-integration)
 5. [Basic Statistics](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w5-statistics)
