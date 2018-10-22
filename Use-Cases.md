@@ -1,20 +1,3 @@
-|User Case Name:|<text goes between the pipes|
-|---|---|
-|Participating Actors:||
-|Goal:||
-|Trigger:||
-|Precondition:||
-|Postcondition:||
-|Basic Flow:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-
 |User Case Name:|1. PatientCreatesNewProblem (US 01.01.01, US 01.01.02, US 01.01.03)|
 |---|---|        
 |Participating Actors:|Patient|
