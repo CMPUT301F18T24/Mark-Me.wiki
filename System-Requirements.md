@@ -116,9 +116,6 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 ### W6: French Language Pack
 * The entire application is translated to French.
 
-### Minimum requirements?
-...
-
 # WOW!...factors.
 * W1: Encryption
 * W2: Search has an auto-correct/auto-fill feature. Possibly based off recent searches.
