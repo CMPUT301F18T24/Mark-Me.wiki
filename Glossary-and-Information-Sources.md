@@ -5,5 +5,5 @@
 |Patient:|Someone who seeks medical attention from a Care Provider. The patient is a user of this app.|
 |Problem:| A visible deviation identified on a patient's skin.|
 |Record:| A timestamped note that provides additional details for an existing problem. These details can include a title, a comment, a corresponding geo-location, a corresponding body-location, and up to 10 photos.|
-|User:|A general term for referencing the person who is using the app. A user can be either a care provider or a patient since these are the only two "modes" of operation, the app can be used in. |
+|User:|References a person who is using the app. The app can treat the user in one of two ways: as a patient, or as a care provider|
 |User Profile:| A profile of a patient consisting of his contact details such as his email address and phone number. Additionally, each profile consists of a unique userid to identify it.|
