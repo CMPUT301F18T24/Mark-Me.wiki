@@ -5,7 +5,7 @@
 |Trigger:| Patient presses the button to create a new problem|
 |Precondition:| None|
 |Postcondition:| Problem is recorded according to user settings|
-|Basic Flow:| 1. Patient is prompted by the system to add a title, description, and date to the problem <br> 2. Patient confirms their title, description, and date <br> 3. System prompts the Patient to choose the body-location where the new Problem is located <br> 4. Patient chooses the body-location of the problem on their body and confirms selection <br> 5. System saves the users problem.|
+|Basic Flow:| 1. The system prompts the user to add a title, description, and date to the problem <br> 2. Patient confirms their title, description, and date <br> 3. System saves the users problem.|
 |Exceptions:| 2. Patient enters title > 30 characters or description > 300 characters. <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
 |Constraints:| Title must be <= 30 characters, description must be <= 300 characters|
 
