@@ -49,21 +49,21 @@
 |User Case Name:|PatientViewsListOfProblems (US 01.02.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|View a list of patient’s problems.|
-|Trigger:|The patient opens a list view of all problems.|
+|Goal:|View a list of the Patient’s problems.|
+|Trigger:|The Patient opens a list view of all their Problems.|
 |Precondition:|None|
-|Postcondition:|A list of all problems is displayed.|
-|Basic Flow:|1. The system display a list of all problems for a patient.|
+|Postcondition:|A list of all Problems is displayed.|
+|Basic Flow:|1. The system displays a list of all problems for a patient.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
 |User Case Name:|PatientCreatesRecordForAProblem (US 01.05.01, 02.02.01, 02.08.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Create and add a new record to an existing problem|
+|Goal:|Create and add a new Record to an existing Problem|
 |Trigger:|Patient presses a button which signifies to "create a new record"|
-|Precondition:|The problem that will be linked to the record must already exist and is visible to the Patient|
-|Postcondition:|New record is added to the existing problem|
-|Basic Flow:|1. Patient selects the problem that will contain the new record. <br> 2. Patient presses the "create new record" button <br> 3. System appends a new record to the selected problem and associates a timestamp to the record <br> 4. System displays empty, modifiable, record to Patient|
+|Precondition:|The Problem that will be linked to the record must already exist and is visible to the Patient|
+|Postcondition:|New Record is added to the existing Problem|
+|Basic Flow:|1. Patient selects the problem that will contain the new record. <br> 2. Patient presses the button to create a new record <br> 3. System appends a new record to the selected Problem and associates a timestamp to the Record <br> 4. System displays empty, modifiable, record to Patient <br> 5. Patient modify's empty record and confirms input <br> 6. System saves record data|
 |Qualities:||
 |Constraints:||
 |Includes:||
@@ -75,26 +75,26 @@
 |User Case Name:|PatientCareProviderViewRecordOfProblem (US 02.01.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:|A list of records for a given problem is visible to the patient or his care provider|
-|Trigger:|Selecting the problem of the Patient|
-|Precondition:|The user is viewing the list problems.|
-|Postcondition:|A list of records for the given problem is displayed|
-|Basic Flow:|1. User selects a problem from the list of problem <br> 2. System queries all the records associated to the problem <br> 3. System displays each record using its title, description, photo, "etc"|
+|Goal:|A list of Records for a given problem is presented to the Actor|
+|Trigger:|Selecting and opening problem of the Patient|
+|Precondition:|The Actor is currently viewing a list of problems.|
+|Postcondition:|A list of Records for the given Problem is displayed|
+|Basic Flow:|1. User selects a problem from the list of problems <br> 2. System queries all records associated to the Problem <br> 3. System displays each record using its title, description, photo, "etc"|
 |Exception:|2. System does not find any records associated to the problem <br> 2.1. System displays an empty list and notifies the user that no records exists|
 |Qualities:||
 |Constraints:||
 |Includes:||
 |Extends:||
 |Related Artifacts:||
-|Notes:|"User" refers to either the Patient or the Care Provider who are using the app|
+|Notes:||
 |Open Issues:||
 
 |User Case Name:|PatientSpecifiesBodyLocationForRecord (02.04.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Patient specifies a body location to a record|
-|Trigger:|Patient clicks the body-location field on a record|
-|Precondition:|Patient is viewing the record that he wishes to associate a body-location to|
+|Goal:|Patient specifies a body-location for a Record|
+|Trigger:|Patient clicks the body-location field on a Record|
+|Precondition:|Patient is viewing the record that they wish to associate a body-location to|
 |Postcondition:|Record displays the body-location that was selected by the user|
 |Basic Flow:|1. Patient clicks on the body-location field <br> 2. System displays all the body-locations and prompts Patient to select a body-location <br> 3. Patient selects body-location <br> 4. System stores the new body-location to the record and displays it|
 |Qualities:||
@@ -126,10 +126,10 @@
 |---|---|
 |Participating Actors:|Care Provider|
 |Goal:|Care Providers can add records to a patient's problem; however, these records only contain a comment field.|
-|Trigger:|Care Provider presses the "add comment record" button|
+|Trigger:|Care Provider presses the button to add a comment record|
 |Precondition:|Care Provider is viewing the problem for which he would like to add a new comment record to.|
 |Postcondition:|A new record is displayed in the list of records for that problem|
-|Basic Flow:|1. Care Provider presses the "add comment record" button <br> 2. System displays an empty record and prompts Care Provider to type a comment for the record <br> 3. Care Provider types and submits a comment <br> 4. System creates a new record with the given comment and adds it to the list of records for the specified problem. |
+|Basic Flow:|1. Care Provider presses the button to add a comment record <br> 2. System displays an empty record and prompts Care Provider to type a comment for the record <br> 3. Care Provider types and submits a comment <br> 4. System creates a new record with the given comment and adds it to the list of records for the specified problem. |
 |Exceptions:|3. Care Provider cancels adding a new comment record<br> 3.1. System returns to the precondition state <br> <br> 3. Care Provider submits an empty comment <br> 3.1. System prompts user to submit a valid (non-empty) comment <br> 3.2. Go to 3|
 |Qualities:||
 |Constraints:||
@@ -160,7 +160,7 @@
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient can view the records in a animated slide show mode to help realize any evidence of an ailment|
-|Trigger:|Patient presses a play button|
+|Trigger:|Patient presses the play button|
 |Precondition:|Patient is viewing an existing problem with the list of records|
 |Postcondition:|Patient returns to the existing problem with the list of records|
 |Basic Flow:|1. Patient presses the play button <br> 2. System "pops" the record photo in a queue of photos and displays it <br> 3. Patient clicks on photo being displayed <br> 4. System discovers queue of photos is empty and returns to the original program flow with the existing problem and the list of records|
@@ -177,10 +177,10 @@
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|The user profile is used to help the system uniquely identify each Patient. Additionally, it is a method for the patient to share his contact information|
-|Trigger:|Patient presses the "create user profile button"|
-|Precondition:|Patient is not logged into any user profile|
+|Trigger:|Patient presses the button to create a  user profile|
+|Precondition:|Patient is not currently logged into any user profile|
 |Postcondition:|Patient is logged into their new user profile and can see the information corresponding to their user profile|
-|Basic Flow:| 1. Patient presses the "create user profile button" <br> 2. System prompts user to enter a userid as well as a password, email address, and phone number which will be associated to that userid <br> 3. Patient enters a userid, password, email address, and phone number <br> 4. System verifies correctness of the Patient's input <br> 5. System stores the new user profile information <br> 6. System automatically logs-in the patient and prompts him to home menu of the app.|
+|Basic Flow:| 1. Patient presses the button to create a user profile <br> 2. System prompts user to enter a userid as well as a password, email address, and phone number which will be associated to that userid <br> 3. Patient enters a userid, password, email address, and phone number <br> 4. System verifies correctness of the Patient's input <br> 5. System stores the new user profile information <br> 6. System automatically logs-in the patient and prompts him to home menu of the app.|
 |Exceptions:| 3. User cancels creating new user profile <br> 3.1. System return to precondition state <br> <br>4. userid is less than 8 characters in length <br> 4.1. System notifies to user that character length is too short <br> 4.2. Patient accepts notification <br> 4.3. Go to 2 <br> <br> 4. userid is not unique <br> 4.1. System notifies to user that the userid is already taken <br> 4.2. Patient accepts notification <br> 4.3. Go to 2 |
 |Qualities:| Make the system enforce users to enter a correct email and phone number |
 |Constraints:|* userid has a minimum character length of 8 <br>* userid is unique|
@@ -212,7 +212,7 @@
 |Participating Actors:|Patient, Care Provider|
 |Goal:|Patients and Care Providers can view the contact details of another Patient, given that their userid is visible|
 |Trigger:|User clicks on the userid of the patient they wish to view the contact details for|
-|Precondition:|Patient's userid must be visable|
+|Precondition:|Patient's userid must be visible|
 |Postcondition:|System displays the contact details of the desired patient|
 |Basic Flow:|1. Patient clicks on desired userid <br> 2. System queries for the contact information of the userid <br> 2. System displays the queried contact details|
 |Qualities:|Query results should feel immediate. For a rule of thumb, the System should display the results within 1 seconds after the user clicked on the userid|
@@ -226,12 +226,12 @@
 |User Case Name:|PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:| Patient |
-|Goal:| Attach a photos to a record|
-|Trigger:| Patient selects option to add photo to a problem record|
+|Goal:| Attach a photo to a record|
+|Trigger:| Patient selects option to add photo record to an existing problem|
 |Precondition:| Patient has opened the records of an existing problem|
-|Postcondition:| Patient adds a photo to a problem record|
-|Basic Flow:| 1. Patient selects option to add photo to a problem record <br> 2 Patient prompted with the camera to take a photo <br> 3. Patient takes a photo they would like to add as a record <br> 4. Patient confirms adding the attached photo <br> 4.1 Patient chooses to retake photo and is returned to the camera  <br> 5. System saves photos to the selected record.  |
-|Exceptions:| 2. Patient picture size > 64KB <br> 2.1 System displays relevant error <br> 2.2 Patient is prompted to retry the picture upload <br> 3. Patient chooses to upload more than 10 photos <br> 3.1 System displays relevant error <br> 3.2 Patient is prompted to retry the picture upload <br> 4. Patient cancels taking a photo <br> 4.1 System returns to record the Patient was viewing |
+|Postcondition:| Patient adds a photo record to a problem|
+|Basic Flow:| 1. Patient selects option to add photo record to a problem <br> 2 Patient is prompted by the System with the camera to take a photo <br> 3. Patient takes a photo they would like to add as a record <br> 4. Patient confirms adding the attached photo <br> 4.1 Patient chooses to retake photo and is returned to the camera  <br> 5. System saves photos to the selected problem.  |
+|Exceptions:| 2. Patient picture size > 64KB <br> 2.1 System displays relevant error <br> 2.2 Patient is prompted to retry the picture upload <br> 3. Patient cancels taking a photo <br> 3.1 System returns to record the Patient was viewing |
 |Qualities:| System saves all photos in under 3 seconds|
 |Constraints:| 1. Photo size must be < 64KB <br> 2. Photo count <= 10|
 |Includes:| |
@@ -332,7 +332,7 @@
 |Trigger:| Actor selects the button to add problem or problem records while offline|
 |Precondition:| Patient has no network connectivity|
 |Postcondition:| System syncs all edits to the problems and records with the server|
-|Basic Flow:| 1. Actor selects edit button for a problem record <br> 2. Actor edits a problem record  <br> 3. Actor confirms changes made <br> 4. System internally saves changes made to records <br> 5. System syncs changes in the background once connection is restored  |
+|Basic Flow:| 1. Actor selects edit button for a problem record <br> 2. Actor edits a problem record  <br> 3. Actor confirms changes made <br> 4. System internally saves changes made to records <br> 5. Connection is restored on the device <br> 6. System syncs all changes made while offline in the background |
 |Exceptions:| |
 |Qualities:| Saving data once reconnected will be done without impeding the Actor|
 |Constraints:| |
@@ -345,8 +345,8 @@
 |User Case Name:|CareProviderAddPatient(US 07.01.01)|
 |---|---|
 |Participating Actors:| Care Provider, Patient|
-|Goal:| Add assigned patient to Care Provider|
-|Trigger:| Care Provider selects button to add a new patient|
+|Goal:| Add assigned Patient to Care Provider|
+|Trigger:| Care Provider selects button to add a new Patient|
 |Precondition:| Care Provider is has been assigned a Patient|
 |Postcondition:| Care Provider adds a Patient to their list of Patients|
 |Basic Flow:| 1. Care Provider selects button to add new Patient <br> 2. Care Provider is prompted by the system to enter a name <br> 3. Care Provider enters the Patients name that they are assigned to and confirms <br> 4. System saves changes made <br> 5. System syncs changes in the background once connection is restored|
@@ -462,10 +462,10 @@ and try again |
 |---|---|
 |Participating Actors:| Patient |
 |Goal:| Patient can upload photos of his body |
-|Trigger:| Patient presses an "upload" button. |
+|Trigger:| Patient presses the upload button. |
 |Precondition:| Patient is in the "body-location" section of the app. |
 |Postcondition:| Uploaded photos of body are visible in the "body-location" section of the app. |
-|Basic Flow:| 1. Patient presses the upload button <br> 2. System prompts user to add a general body photo <br> 3. Patient submits general body photo <br> 4. System stores general body-photo <br> 5. System returns to the "body-location" section of the app with new photos visable |
+|Basic Flow:| 1. Patient presses the upload button <br> 2. System prompts user to add a front body photo and back body photo <br> 3. Patient submits a front and back body photo <br> 4. System stores both body-photos <br> 5. System returns to the "body-location" section of the app with new photos visible |
 |Exceptions:| 2. System does not detect front-body photo <br> 2.1. System prompts user to add front-body photo <br> 2.2. Go to 3 <br> <br> 2. System does not detect back-body photo <br> 2.1. System prompts user to add back-body photo <br> 2.2. Go to 3 <br> <br> 3. Patient cancels submitting photo <br> 3.1. Got to 5|
 |Qualities:| |
 |Constraints:| |
