@@ -18,31 +18,31 @@
 |User Case Name:|PatientCreatesNewProblem (US 01.01.01, US 01.01.02, US 01.01.03)|
 |---|---|        
 |Participating Actors:|Patient|
-|Goal:| Record a problem|
-|Trigger:| Patient presses a button to record a problem|
+|Goal:| Record a new problem|
+|Trigger:| Patient presses the button to create a new problem|
 |Precondition:| None|
 |Postcondition:| Problem is recorded according to user settings|
-|Basic Flow:| 1. Patient is prompted to add a title, description, and date to the problem <br> 2. Patient submits their title, description, and date <br> 3. System prompts the Patient to choose the body location  <br> 4. Patient chooses the location of the problem on their body <br> 5. System saves the users problem.|
-|Exceptions:| 2. If user enters title > 30 characters or description > 300 characters. <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
+|Basic Flow:| 1. Patient is prompted by the system to add a title, description, and date to the problem <br> 2. Patient confirms their title, description, and date <br> 3. System prompts the Patient to choose the body-location where the new Problem is located <br> 4. Patient chooses the body-location of the problem on their body and confirms selection <br> 5. System saves the users problem.|
+|Exceptions:| 2. Patient enters title > 30 characters or description > 300 characters. <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
 |Constraints:| Title must be <= 30 characters, description must be <= 300 characters|
 
-|User Case Name:|PatientDeletesAProblems (US 01.04.01)|
+|User Case Name:|PatientDeleteProblem (US 01.04.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Delete a problem.|
-|Trigger:|Patient presses a button to delete a problem.|
-|Precondition:|Problem to delete must already exist.|
+|Goal:|Delete an existing Problem|
+|Trigger:|Patient presses the button to delete a problem|
+|Precondition:| Patient must have at least an existing Problem|
 |Postcondition:|Problem is deleted.|
-|Basic Flow:|1. Patient is prompted to confirm deletion. <br> 2. Patient presses confirm. <br> 3. System removes the problem and all dependant records, body locations and notifications from storage.|
+|Basic Flow:|1. Patient is prompted by the System to confirm deletion. <br> 2. Patient presses confirm. <br> 3. System removes the problem and all dependent records, body locations and notifications from storage.|
 
 |User Case Name:|PatientEditsAProblems (US 01.03.01, US 01.01.02, US 01.01.03)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Edit a problem.|
-|Trigger:|Patient presses a button to edit a problem.|
-|Precondition:|Problem to edit must already exist.|
-|Postcondition:|Problem information is updated with the new information provided by the patient.|
-|Basic Flow:|1. The system makes the time, date and information editable. <br> 2. The patient edits the information and presses save. <br> 3. The system updates the information in storage.|
+|Trigger:|Patient presses the button to edit a Problem.|
+|Precondition:|Patient must have at least one editable Problem|
+|Postcondition:|Problem information is updated with the new information provided by the Patient.|
+|Basic Flow:|1. The System makes the time, date and information editable. <br> 2. The Patient edits the information and presses save. <br> 3. The System updates the information in storage.|
 |Exceptions:| 2. If user enters title > 30 characters or description > 300 characters. <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
 |Constraints:| Title must be <= 30 characters, description must be <= 300 characters|
 
