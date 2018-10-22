@@ -32,7 +32,7 @@
 |User Case Name:|4. PatientViewsListOfProblems (US 01.02.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|View a list of the patient’s problems.|
+|Goal:|View a list of a patient’s problems.|
 |Trigger:|The Patient opens a list view of all their problems.|
 |Precondition:|None|
 |Postcondition:|A list of all Problems is displayed.|
@@ -108,7 +108,7 @@
 |User Case Name:|9. CareProviderAddsNewCommentRecord (02.07.01)|
 |---|---|
 |Participating Actors:|Care Provider|
-|Goal:|Care Providers can add records to a patient's problem; However, these records only contain a comment field.|
+|Goal:|Care Provider adds a comment record to a patient problem.|
 |Trigger:|Care Provider presses the button to add a comment record.|
 |Precondition:|Care Provider is viewing a patient's problem.|
 |Postcondition:|A new record is displayed in the list of records for that problem.|
@@ -125,7 +125,7 @@
 |User Case Name:|10. PatientGetsExampleOfHowToTakePhoto (02.09.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|To achieve consistency for all photos, an overlay of the previous photo is shown when taking a new photo.|
+|Goal:|System overlays an example outline on the live camera while taking a photo for a record.|
 |Trigger:|Patient presses the button for adding a new photo to the record.|
 |Precondition:|Patient is viewing an existing record and has selected the body-location for which they will be taking a photo.|
 |Postcondition:|An example of how the photo should be taken is displayed.|
@@ -142,7 +142,7 @@
 |User Case Name:|11. PatientViewPhotoRecordsInSlideShow (02.10.01)|
 |---|---|
 |Participating Actors:|Care Provider, Patient|
-|Goal:|Patient can view photo records for a problem in a slide show mode.|
+|Goal:|Patient views photo records for a problem in slide show mode.|
 |Trigger:|Patient presses the play button.|
 |Precondition:|Patient is viewing an existing problem with existing photo records.|
 |Postcondition:|Patient returns to the existing problem with the list of records.|
@@ -159,7 +159,7 @@
 |User Case Name:|12. PatientCreatesUserProfile (US 03.01.01, US 03.01.02, US 03.01.03)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|The user profile is used to help the system uniquely identify each patient. Additionally, it is a method for the patient to share his contact information.|
+|Goal:|Patient creates a new user profile using information provided by the user|
 |Trigger:|Patient presses the button to create a user profile.|
 |Precondition:|Patient is not currently logged into any user profile.|
 |Postcondition:|Patient is logged into their new user profile and can see the information corresponding to their user profile.|
@@ -176,7 +176,7 @@
 |User Case Name:|13. PatientEditsContactInformation (US 03.02.01)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Patients can modify the email address and phone number associated to their user profiles.|
+|Goal:|Patients modifies the email address or phone number associated to their user profiles.|
 |Trigger:|Patient clicks on the specific contact detail they want to edit (ie. email text field or phone number text field).|
 |Precondition:|Patient has logged into his user profile and the system is displaying their contact information.|
 |Postcondition:|System displays the new contact information|
@@ -193,8 +193,8 @@
 |User Case Name:|14. PatientCareProviderViewContactInformation (US 03.03.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:|Patients can view their own contact details and Care Providers can view the contact details of a patient that has given them access.|
-|Trigger:|Actor clicks on the userid of the patient of which they want to view the contact details.|
+|Goal:|User views their own contact details or a Care Providers views the contact details of a patient that has given them permission.|
+|Trigger:|User clicks on the userid of the patient of which they want to view the contact details.|
 |Precondition:|Patient's userid must be visible.|
 |Postcondition:|System displays the contact details of the desired patient.|
 |Basic Flow:|1. User clicks on desired userid. <br> 2. System queries for the contact information of the userid. <br> 2. System displays the resulting contact details.|
@@ -210,7 +210,7 @@
 |User Case Name:|15. PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:| Attach a photo to a record|
+|Goal:| Attach a photo to a problem record|
 |Trigger:| Patient selects option to add photo record to an existing problem.|
 |Precondition:| Patient has opened the records of an existing problem.|
 |Postcondition:| Patient adds a photo record to a problem.|
@@ -290,7 +290,7 @@
 |Extends:| |
 |Related Artifacts:| |
 |Notes:| |
-|Open Issues:| | 
+|Open Issues:| |
 
 |User Case Name:|20. PatientEditsProblemOrRecordOffline(US 08.01.01)|
 |---|---|
@@ -299,7 +299,7 @@
 |Trigger:| User selects the button to edit problems or records while offline.|
 |Precondition:| 1. Patient has no network connectivity. <br> 2. Patient has existing editable problem or record.|
 |Postcondition:| System syncs all edits to the problems with the server|
-|Basic Flow:| 1. User selects edit button for a problem or record <br> 2. User edits a problem or record  <br> 3. User confirms changes. <br> 4. System internally saves changes made to problems or records. <br> 5. System syncs changes in the background once connection is restored.|
+|Basic Flow:| 1. User selects edit button for a problem or record <br> 2. User edits a problem or record  <br> 3. User confirms changes. <br> 4. System internally saves changes made to problems or records. <br> 5. Connection is restored on the device. <br> 6. System syncs all changes made while offline in the background.|
 |Exceptions:| |
 |Qualities:|Saving data once reconnected will be done without impeding the user.|
 |Constraints:| |
@@ -346,7 +346,7 @@
 |User Case Name:|23. CareProviderBrowsePatientProblems(US 07.01.02)|
 |---|---|
 |Participating Actors:| Care Provider, Patient|
-|Goal:| Care providers can see a patient's problems.|
+|Goal:| Care providers views a list of patient's problems.|
 |Trigger:| Care Provider selects button to view a patient's problems.|
 |Precondition:| Care Provider is assigned a Patient.|
 |Postcondition:| Care Provider sees a view of a patients problems.|
@@ -363,7 +363,7 @@
 |User Case Name:|24. CareProviderAddCommentPatientProblem(US 07.01.03)|
 |---|---|
 |Participating Actors:| Care Provider, Patient|
-|Goal:| Care Providers can add a comment record to a patient problem.|
+|Goal:| Care Providers adds a comment record to a patient problem.|
 |Trigger:| Care Provider selects a button to add a comment record to a problem.|
 |Precondition:| Care Provider has opened and is viewing a Patient problem.|
 |Postcondition:| Care Provider adds a comment record to a Patient problem.|
@@ -380,7 +380,7 @@
 |User Case Name:|25. CareProviderViewsPatientsList (US 06.01.01)|
 |---|---|
 |Participating Actors:|Care Provider, Patient|
-|Goal:| Care Providers can view a list of their Patients|
+|Goal:| Care Provider views a list of their Patients|
 |Trigger:| Care Provider presses a button to view Patient list.|
 |Precondition:||
 |Postcondition:| Care Provider is presented with a list of all Patients assigned to them.|
@@ -396,7 +396,7 @@
 |User Case Name:|26. SearchProblemOrRecordsByKeywords (US 04.01.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:| User specifies a set of keywords to search for problems or records.|
+|Goal:| User specifies a set of keywords to search for problems or records and is presented with all records or problems matching all specified keywords.|
 |Trigger:| User selects search button.|
 |Precondition:| |
 |Postcondition:| User is presented with Problems and Records matching all keywords|
@@ -412,7 +412,7 @@
 |User Case Name:|27. SearchProblemOrRecordByKeywordNearGeoLocation (US 04.02.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:| User specifies a set of keywords and chooses a geo-location to to search for problems or records containing all keywords specified and near a specified geo-location.|
+|Goal:| User specifies a set of keywords and chooses a geo-location to search for problems or records and is presented with all records or problems containing all keywords specified and near the specified geo-location.|
 |Trigger:| User selects search button and chooses to search by geo-location|
 |Precondition:||
 |Postcondition:| User is presented with Problems and Records matching all keywords and near a specified geo-location|
@@ -428,7 +428,7 @@
 |User Case Name:|28. SearchProblemOrRecordByKeywordNearBodyLocation (US 04.03.01)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:| User specifies a set of keywords and a body-location used to search for problems or records.|
+|Goal:| User specifies a set of keywords and a body-location used to search for problems or records and is presented with all records or problems containing all keywords specified and near the specified body-location.|
 |Trigger:| User selects search button and chooses to specify a body-location.|
 |Precondition:| |
 |Postcondition:| User is presented with Problems and Records that match all keywords and in a specified body-location.|
@@ -444,7 +444,7 @@
 |User Case Name:|29. PatientUploadsBodyLocationPhotos (US 11.01.01 and 11.03.01)|
 |---|---|
 |Participating Actors:| Patient|
-|Goal:| Patient can upload photos of his body |
+|Goal:| Patient uploads photos of their body |
 |Trigger:| Patient presses the upload button. |
 |Precondition:| Patient is in the "body-location" section of the app.|
 |Postcondition:| Uploaded photos of body are visible in the "body-location" section of the app.|
@@ -461,7 +461,7 @@
 |User Case Name:|30. PatientSelectsBodyLocation (US 11.02.01, US 11.04.01) |
 |---|---|
 |Participating Actors:| Patient|
-|Goal:| Patient can reference a location on his body using his body-location photos. |
+|Goal:| Patient references a location on their body using their body-location photos. |
 |Trigger:| Patient clicks on a point on the body. |
 |Precondition:| |
 |Postcondition:| The selected body-location is referenced clearly. |
@@ -478,7 +478,7 @@
 |User Case Name:|31. AppSyncsWithCloud (WF 1)|
 |---|---|
 |Participating Actors:|System, Cloud|
-|Goal:|Whenever the app syncs the patient's problems and its related records, the system first encrypts the content before delivering it to the cloud.|
+|Goal:| System encrypts data being delivered to the cloud.|
 |Trigger:|System detects that a sync is possible.|
 |Precondition:|New content is available to sync into the cloud|
 |Postcondition:|New content exists in the cloud in a encrypted format.|
@@ -494,7 +494,7 @@
 |User Case Name:|32. PatientCareProviderSearchesForProblem (WF 2)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:|The system consists of a smart search to improve query results for the user when they search for a problem or record.|
+|Goal:| The System displays the most 3 recent searches when performing a search operation|
 |Trigger:|User clicks on the search text field.|
 |Precondition:|A search text field is visible on the screen.|
 |Postcondition:|Query results are displayed on the screen.|
@@ -512,7 +512,7 @@
 |User Case Name:|33. PatientAddsRecordPhotoThroughGallery (WF 3)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Rather than taking a live photo (which is the default), the patient can choose to upload an already existing photo in their phone's gallery.|
+|Goal:|Patient uploads a problem record photo from their phone gallery rather than the live camera|
 |Trigger:|Patient presses the "upload from gallery" button|
 |Precondition:|Patient has a photo in their gallery. Patient is currently viewing "add photo" menu.|
 |Postcondition:||
@@ -529,7 +529,7 @@
 |User Case Name:|34. SystemNotifiesPatientOnProblem (WF 4)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|It is expected that the patient will be forgetful. The app will regularly notify the patient to take record photos for their problems.|
+|Goal:| System notifies the patient when it is time to make an update to a problem|
 |Trigger:|System determines it needs to trigger a notification.|
 |Precondition:|The patient has set a notification timer on the problem.|
 |Postcondition:|The patient is adding a new record for the notified problem.|
@@ -546,7 +546,7 @@
 |User Case Name:|35. PatientCareProviderViewsStats (WF 5)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Patients can view some basic statistics regarding a problem.|
+|Goal:|Patients views some basic statistics regarding a problem.|
 |Trigger:|Patient presses the "View Statistics" button.|
 |Precondition:||
 |Postcondition:|System displays the statistics of a problem.|
@@ -563,7 +563,7 @@
 |User Case Name:|36. PatientCareProviderSelectLanguageMode (WF 6)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
-|Goal:|Since this app is used in Canada, bilingual (English and French) support is recommended.|
+|Goal:| The System text is translated entirely to French|
 |Trigger:|User changes the language mode.|
 |Precondition:||
 |Postcondition:|The system changes UI text language.|
