@@ -1,1 +1,86 @@
 Important information discussed during each meeting, refer to these to catch up if you missed any of the meetings.
+
+October 16, 2018   Meeting #1
+Driving design decisions:
+- Intuitive design > usability without tutorial.
+- Flexible design > object oriented, MVC
+- Main functionality in minimum 1-2 clicks.
+
+Summary of the base feature:
+- Software runs on phone.
+- Take photos of skin issues.
+* Record a brief title and description for the first photo.
+* Must have a time-stamp.
+- Remember to take photos (notification), at a time set by a user.
+- Keep notes on medical issues.
+- View photos/notes personally, or show to a physician, they must be sorted chronologically.
+- Photos/Notes must be mapped to a location
+* Location must be indicated by clicking on a paper-doll-like.
+- Record GPS location (optionally).
+- Cloud integration?
+- Terms of service.
+
+Here is a list of design questions we came across.
+
+In conclusion: We will be answering most of these while looking at use cases.
+
+Extra stuff from meeting:
+- Swipe left or right to navigate.
+- Start with camera or body part. These are interchangeable based on our current design decisions.
+- Each ailment could be a collection of images with its own properties.
+
+
+
+October 17, 2018   Meeting #2
+Admin Decisions:
+TravisCI - Continuous integration.
+Github - Push to one repository.
+Weekly scrum meetings during the Wednesday labs.
+**Code will follow the coding standard as outlined in the labs.**
+**Code will be reviewed by at least one other person before being merged into the main branch.**
+
+New driving design decisions:
+Compress images before uploading into the server.
+Minimal load time, (Cache everything).
+
+Design questions:
+Task basics > Is a "Task" a "Problem".
+
+Problem is definitely an ailment.
+Records map to problems.
+Task basics > is related to a problem.
+
+User Profile > What does it mean by a username is "visible.
+When a username is shown, ex) you search for a patient or you have a dashboard of people where you see a username, then you should also be able to see the person's contact information.
+
+How do you define consistency? Taking the same photos, same time intervals.
+It's up to us on our granularity.
+
+What is a sysadmin? What sysadmin do?
+The photos only need to be 64kb, need to compress the photos, when storing on the cloud. Scale the image if possible.
+
+Comments:
+The problem hints at some sort of "server" component, but does not explain what the server does. Does it store all data?
+Yes, it stores some data on the cloud.
+
+TA meeting:
+Riskier -> Core functionality is done first, any experimentation with the core functionality.
+The 
+
+
+
+October 19, 2018 Meeting #3
+Tao dropped out of the course, need to contact instructor.
+
+We need a license for our GitHub, add the LGPL-> Lesser general public license v3.
+We need to add TravisCI to GitHub.
+We need to define system requirements & use cases for all WOW factors that we agreed to.
+
+We defined body-location granularity by body sections.
+When we search "near" we simply search for a body section and it will display problems near a section.
+
+If we come across any design decisions, come up with a solution and discuss with us if its reasonable. I will update the documentation.
+
+Writing use-cases:
+- Put user story number in the title, not the artifacts.
+
