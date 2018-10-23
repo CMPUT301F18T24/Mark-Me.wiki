@@ -30,8 +30,9 @@ Extra stuff from meeting:
 - Each ailment could be a collection of images with its own properties.
 
 
-
+********************************************************
 October 17, 2018   Meeting #2
+
 Admin Decisions:
 TravisCI - Continuous integration.
 Github - Push to one repository.
@@ -68,8 +69,9 @@ Riskier -> Core functionality is done first, any experimentation with the core f
 The 
 
 
-
+********************************************************
 October 19, 2018 Meeting #3
+
 Tao dropped out of the course, need to contact instructor.
 
 We need a license for our GitHub, add the LGPL-> Lesser general public license v3.
