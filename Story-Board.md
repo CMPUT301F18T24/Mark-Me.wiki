@@ -13,7 +13,7 @@ Displays what the main home page will look like for the _Care Provider_ and the 
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-04.png)
 ### 2.B - _Patient_ Home Page
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-04N.png)
-### 2.C - _Patient_ Home Page
+### 2.C - View _Patient_ records on problem
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-05.png)
 ## 3 - Settings
 Displays the possible settings that the user will have access to.
