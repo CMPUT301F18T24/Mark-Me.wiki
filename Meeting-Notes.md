@@ -86,3 +86,11 @@ If we come across any design decisions, come up with a solution and discuss with
 Writing use-cases:
 - Put user story number in the title, not the artifacts.
 
+
+********************************************************
+October 24, 2018 Meeting #4
+
+- We worked on the UML diagrams.
+- Problems we came across:
+   - If we get a list of all records, should we keep a tag per record so we can reference which problem it came from.
+   - Should the problem model and record model both implement observable?
