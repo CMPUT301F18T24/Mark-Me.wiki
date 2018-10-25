@@ -94,3 +94,7 @@ October 24, 2018 Meeting #4
 - Problems we came across:
    - If we get a list of all records, should we keep a tag per record so we can reference which problem it came from.
    - Should the problem model and record model both implement observable?
+- Assumption: Activity == View, for simplicity. We ignore that the activity has some elements of controllers.
+
+Making meetings better:
+- Too slow, we need to focus on goals.  Time limit for discussion?
