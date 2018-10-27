@@ -98,3 +98,17 @@ October 24, 2018 Meeting #4
 
 Making meetings better:
 - Too slow, we need to focus on goals.  Time limit for discussion?
+
+********************************************************
+October 26, 2018 Meeting #5
+- Consensus on controllers: 
+  - A controller can have many models (declares it).
+  - Controller has the model. All requests for data or editing data goes through the controller.
+  - The only difficulties we might run into is granularity of controller.
+
+- We define roles at the start, ie. we determine whether they are care provider or patient at the signup page.
+- The patient adds their care providers using their user name in the settings.
+
+TA questions: - Should the controller have a composition with the model, because the lifelines are linked.
+
+- Scrum for next week: Should we have a direct reference to the model in our views. Is this still active MVC?
