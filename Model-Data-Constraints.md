@@ -15,6 +15,18 @@
 - Descriptions have a maximum length of 300 characters.
 - Problems can be added, edited and deleted.
 
+### Records:
+- Records contain the following info:
+  - Required: Title, timestamp
+  - Optionally: Description, photo, geo-location, body location and comment.
+- A maximum of 10 photos can be added.
+- Photos should be less than 64KB in size.
+- A geo-location should be in GPS coordinates.
+- A body location should refer to a specific body part(*)
+- Records can be added.
+
+(*) We have not yet decided on the granularity of body parts, so it's best if you simply confirm that the body location string is not empty.
+
 ***
 ### Unrelated data constraints:
 - Care Provider:
@@ -25,3 +37,7 @@
   - Has a back and front body photo.
   - There are at least 2 body location photos.
   - Had "body location" points.
+- Searching:
+  - Remember last 3 searches.
+- Updates:
+  - There is a set of reminders for each problem.
