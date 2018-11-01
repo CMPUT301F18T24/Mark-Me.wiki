@@ -21,4 +21,4 @@
 [8] "User," Webopedia, [Online]. Available: https://www.webopedia.com/TERM/U/user.html. [Accessed 22 10 2018]. <br>
 [9] "User Profile," Techopedia, [Online]. Available: https://www.techopedia.com/definition/16137/user-profile. [Accessed 22 10 2018]. <br>
 
-This project is **open source**. We are using Apache License V2, please see license (put link here) for more details.
+This project is **open source**. We are using Apache License V2, please see [license](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/LICENSE) for more details.
