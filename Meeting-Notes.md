@@ -109,6 +109,14 @@ October 26, 2018 Meeting #5
 - We define roles at the start, ie. we determine whether they are care provider or patient at the signup page.
 - The patient adds their care providers using their user name in the settings.
 
-TA questions: - Should the controller have a composition with the model, because the lifelines are linked.
+********************************************************
+October 31, 2018 Meeting #6
+- Either say we're doing continuous integration or set aside time for the end. Be clear about what when we're testing.
+- Usually: Automate the functional testing w/unit cases.
+- Usually: Integration testing is done manually.
+- Not all tests need to be "unit" tests in code. You can also have verifiable tests.
 
-- Scrum for next week: Should we have a direct reference to the model in our views. Is this still active MVC?
+- Also for release planning, be more specific about dates.
+- Good idea for people signing up for a bunch of issues.
+
+- M-V-P is OK for an implementation. We can always change it later, but we should make sure we document it.
