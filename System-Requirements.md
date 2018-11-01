@@ -16,13 +16,13 @@ To make it easier to understand the system, I created a concrete representation 
 
 ## Care Provider
 ### Care Provider
-* Keep track of a list of patients.
+* Keep track of a list of their patients.
 * Edit their list of patients.
 * Browse problems of each patient that exists in their list of patients.
 * Add comment records to each patient's problems that exist in their list of patients.
 
 ### Patient Assigned
-* Keep track of a list of patients they monitor.
+* Keeps track of a list of their care providers.
 * A patient must add the care provider, to allow the care provider to view the patient's information.
 Note: This requirement was introduced from forum discussion feedback.
 
