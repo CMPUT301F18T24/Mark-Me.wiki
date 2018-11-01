@@ -1,5 +1,6 @@
 ### User Profile:
 - Each profile has a unique user ID.
+- Each profile has a password.
 - Each user ID is at least 8 characters.
 - Each profile has an email address.
 - Each profile has a phone number.
