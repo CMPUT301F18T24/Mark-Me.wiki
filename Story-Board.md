@@ -4,7 +4,7 @@ The following photos explain the storyboard of the application. It will explain 
 ### [2 - Main Home Page](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#2---main-home-page-1)
 ### [3 - Settings](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#3---settings-1)
 ### [4 - Record information for Patient](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#4---record-information-for-patient-1)
-### 5 - Geo-location Map
+### [5 - Geo-location Map](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#5---Geo-location-Map-1)
 ### 6 - Problem Creation
 ### 7 - Record Creation
 ### 8 - Problem List
