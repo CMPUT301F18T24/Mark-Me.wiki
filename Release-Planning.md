@@ -43,6 +43,6 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 4. [Phone Gallery Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w3-phone-gallery-integration)
 5. [Basic Statistics](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w5-statistics)
-6. [French Language Pack](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w6-french-language-pack)
+6. [French Language Pack](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w6-french-language-pack) - Dorsa
 
 ### Testing (December 2, 2018)
