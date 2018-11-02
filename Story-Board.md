@@ -5,9 +5,9 @@ The following photos explain the storyboard of the application. It will explain 
 ### [3 - Settings](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#3---settings-1)
 ### [4 - Record information for Patient](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#4---record-information-for-patient-1)
 ### [5 - Geo-location Map](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#5---Geo-location-Map-1)
-### 6 - Problem Creation
-### 7 - Record Creation
-### 8 - Problem List
+### [6 - Problem Creation](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#6---Problem-Creation-1)
+### [7 - Record Creation](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#7---Record-Creation-1)
+### [8 - Problem List](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#8---Problem-List-1)
 
 
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-01.png)
