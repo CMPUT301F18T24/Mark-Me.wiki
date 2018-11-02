@@ -422,7 +422,7 @@
 |Precondition:| |
 |Postcondition:| User is presented with Problems and Records that match all keywords and in a specified body-location.|
 |Basic Flow:| 1. User selects search button. <br> 2. System presents User with search box menu. <br> 3. User enters keywords into the keyword section and confirms entry. <br> 4. User clicks body-location button and is prompted by the system to choose a body-location. <br> 5. User specifies body-location. <br> 6. User confirms search. <br> 7. System presents User with all Problems and Records matching the specified keywords and are near the specified body-location|
-|Exceptions:| 3. User presses the cancel button. <br> 3.1. User returns to previous program flow. <br> <br> 7. System was unable to query any body-locations that match the keyword. <br> 7.1. System notifies user with error message <br> 7.2. User confirms error message <br> 7.3. Go to 3.|
+|Exceptions:| 3. User presses the cancel button. <br> 3.1. System returns user to previous program flow. <br> <br> 7. System was unable to query any body-locations that match the keyword. <br> 7.1. System notifies user with error message <br> 7.2. User confirms error message <br> 7.3. Go to 3.|
 |Qualities:| 1. System will return relevant information in under 2 seconds <br> 2. System will attempt to auto-fill keywords for the User.|
 |Constraints:||
 |Includes:| |
