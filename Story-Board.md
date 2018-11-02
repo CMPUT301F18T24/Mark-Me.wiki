@@ -1,14 +1,13 @@
 # Mark-Me Storyboard
 The following photos explain the storyboard of the application. It will explain what the user(s) will be able to see and describe the transitions and flows about some storyboard elements. Please view the comments related to the storyboard elements for more information.
-## [Link-name2](#Header2)
-## 1 - Login Activity
-## 2 - Main Home Page
-## 3 - Settings
-## 4 - Record information for Patient
-## 5 - Geo-location Map
-## 6 - Problem Creation
-## 7 - Record Creation
-## 8 - Problem List
+### 1 - Login Activity(https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#1---login-activity-1)
+### 2 - Main Home Page(https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#2---main-home-page-1)
+### 3 - Settings(https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#3---settings-1)
+### 4 - Record information for Patient(https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#4---record-information-for-patient-1)
+### 5 - Geo-location Map
+### 6 - Problem Creation
+### 7 - Record Creation
+### 8 - Problem List
 
 
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-01.png)
