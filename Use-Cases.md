@@ -98,7 +98,7 @@
 |Trigger:|Patient clicks the title/comment field on a record.|
 |Precondition:|Patient is viewing the record that he wishes to associate a title or comment.|
 |Postcondition:|Record displays the new title and comment given by the user.|
-|Basic Flow:|1. Patient clicks on the title or comment text field. <br> 2. System displays keyboard input and prompts user to enter title. <br> 3. User enters title or comment into the text field. <br> 4. System updates the information for the record and displays it. <br>|
+|Basic Flow:|1. Patient clicks on the title or comment text field. <br> 2. System displays keyboard input and prompts user to enter title. <br> 3. User enters title or comment into the text field. <br> 4. User clicks away from the keyboard or hits enter. <br> 5. System updates the information for the record and displays it. <br>|
 |Exceptions:||
 |Qualities:||
 |Constraints:||
@@ -132,8 +132,8 @@
 |Trigger:|Patient presses the button for adding a new photo to the record.|
 |Precondition:|Patient is viewing an existing record and has selected the body-location for which they will be taking a photo.|
 |Postcondition:|An example of how the photo should be taken is displayed.|
-|Basic Flow:|1. Patient presses the button for adding a new photo to the record <br> 2. System prompts a live-camera with an overlay example of how they should line-up his body-location part. <br>|
-|Exceptions:||
+|Basic Flow:|1. Patient presses the button for adding a new photo to the record <br> 2. System prompts a live-camera with an overlay example of how they should line-up his body-location part. <br> 3. Patient lines up his body-part as illustrated by the overlay. <br> |
+|Exceptions:|3. Patient hits a cancel button. <br> 3.1. System returns to the precondition state.|
 |Qualities:||
 |Constraints:||
 |Includes:||
