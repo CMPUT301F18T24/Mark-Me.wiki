@@ -20,7 +20,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems)
 8. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details) - Jose
 9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
-10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps) - Dorsa
+10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps) 
 11. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration) - Dorsa
 
 ### Less-Critical/Easy Difficulty (Can be Started Closer to Deadline - November 18, 2018)
