@@ -17,6 +17,7 @@
 |Precondition:|The problem must exist.|
 |Postcondition:|Problem is deleted.|
 |Basic Flow:|1. System prompts patient to confirm deletion. <br> 2. Patient presses confirm. <br> 3. System removes the problem and all dependent records, body locations and notifications from storage.|
+|Exceptions:|2. Patient presses cancel <br> 2.1. Return to original program flow where the existing problem is still view-able|
 
 |User Case Name:|3. PatientEditsAProblems (US 01.03.01, US 01.01.02, US 01.01.03)|
 |---|---|
