@@ -38,6 +38,7 @@
 |Precondition:|None|
 |Postcondition:|A list of all Problems is displayed.|
 |Basic Flow:|1. The system displays a list of all problems for a patient.|
+|Exception:|1. System does not find any Problems associated to the Patient. <br> 1.1. System displays an empty list and notifies the user that no Problem exists.|
 |Qualities:|The first 10 records are loaded in <1 second.|
 
 |User Case Name:|5. PatientCreatesRecordForAProblem (US 01.05.01, 02.02.01, 02.08.01)|
