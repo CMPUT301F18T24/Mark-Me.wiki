@@ -27,7 +27,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency) - Curtis
 13. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements)
-14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption)
+14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption) - Dorsa
 
 ### Testing (November 19, 2018)
 
