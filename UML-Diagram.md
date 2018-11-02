@@ -1,3 +1,3 @@
 Note: This is the largest size that github will render the UML. If it is too small to read, here is a [pdf](https://github.com/CMPUT301F18T24/Mark-Me/raw/master/doc/CMPUT301F18W24UML%20(2).pdf) version.
 
-[[https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML200.png]]
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML200.png=1250x1250)
