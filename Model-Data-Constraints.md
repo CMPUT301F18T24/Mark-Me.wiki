@@ -14,7 +14,7 @@
   - Title, date started, and description
 - Titles have a maximum length of 30 characters.
 - Descriptions have a maximum length of 300 characters.
-- Problems can be added, edited and deleted.
+- Problems can be added, edited and deleted to a patient.
 
 ### Records:
 - Records contain the following info:
