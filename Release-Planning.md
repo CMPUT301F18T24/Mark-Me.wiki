@@ -9,7 +9,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 1. [User Profile](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#user-profile) - Vishal
 2. [Care Provider](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#care-provider-1) -Rizwan
 3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) - Jose
-4. [Body Locations](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-locations)
+4. [Body Locations](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-locations) - Curtis
 5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs)
 6. [Taking Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#taking-photographs) -Rizwan
 
@@ -18,12 +18,12 @@ The numbering below does not imply any kind of linear schedule and is only used 
 7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems)
 8. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details) - Jose
 9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
-10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps)
+10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps) 
 11. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration)
 
 ### Less-Critical/Easy Difficulty (Can be Started Closer to Deadline - Wednesday, 19 November 2018)
 
-12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency)
+12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency) - Curtis
 13. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements)
 14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption)
 
