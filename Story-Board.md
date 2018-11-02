@@ -1,6 +1,6 @@
 # Mark-Me Storyboard
 The following photos explain the storyboard of the application. It will explain what the user(s) will be able to see and describe the transitions and flows about some storyboard elements. Please view the comments related to the storyboard elements for more information.
-## 0 - Navigation Bar
+## [Link-name2](#Header2)0 - Navigation Bar
 ## 1 - Login Activity
 ## 2 - Main Home Page
 ## 3 - Settings
