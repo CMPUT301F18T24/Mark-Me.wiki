@@ -8,7 +8,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 1. [User Profile](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#user-profile) - Vishal
 2. [Care Provider](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#care-provider-1) -Rizwan
-3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) - Vishal
+3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) 
 4. [Body Locations](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-locations)
 5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs)
 6. [Taking Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#taking-photographs) -Rizwan
@@ -17,7 +17,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems)
 8. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details)
-9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching)
+9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
 10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps)
 11. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration)
 
