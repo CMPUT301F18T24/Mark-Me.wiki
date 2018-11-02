@@ -10,7 +10,6 @@
 ### [8 - Problem List](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#8---Problem-List-1)
 
 The following photos explain the storyboard of the application. It will explain what the user(s) will be able to see and describe the transitions and flows about some storyboard elements. Please view the comments related to the storyboard elements for more information.
-![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-01.png)
 
 ## 0 - Navigation Bar
 Displays what the navigation bar (which will be visible on the bottom of the device at all times) looks like and functions
