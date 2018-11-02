@@ -82,6 +82,7 @@
 |Precondition:|Patient is viewing the record that they wish to associate a body-location.|
 |Postcondition:|Record displays the body-location that was selected by the user.|
 |Basic Flow:|1. Patient clicks on the body-location field. <br> 2. System displays all the body-locations and prompts patient to select a body-location. <br> 3. Patient selects body-location. <br> 4. System adds the new body-location to the record and displays it.|
+|Exceptions:|2. No body-locations exist. <br> 2.1. System prompts user to first add the required body-locations. <br> 2.2. Return to the precondition.|
 |Qualities:||
 |Constraints:||
 |Includes:|PatientSelectsBodyLocation (US 11.02.01)|
