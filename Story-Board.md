@@ -1,5 +1,6 @@
 # Mark-Me Storyboard
 The following photos explain the storyboard of the application. It will explain what the user(s) will be able to see and describe the transitions and flows about some storyboard elements. Please view the comments related to the storyboard elements for more information.
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-01.png)
 ### [1 - Login Activity](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#1---login-activity-1)
 ### [2 - Main Home Page](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#2---main-home-page-1)
 ### [3 - Settings](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#3---settings-1)
@@ -9,8 +10,6 @@ The following photos explain the storyboard of the application. It will explain 
 ### [7 - Record Creation](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#7---Record-Creation-1)
 ### [8 - Problem List](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#8---Problem-List-1)
 
-
-![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-01.png)
 ## 0 - Navigation Bar
 Displays what the navigation bar (which will be visible on the bottom of the device at all times) looks like and functions
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/Storyboard%20pngs/Cmput301Storyboard%20-%20Draft-03.png)
