@@ -150,7 +150,7 @@
 |Precondition:|Patient is viewing an existing problem with existing photo records.|
 |Postcondition:|Patient returns to the existing problem with the list of records.|
 |Basic Flow:|1. Patient taps the screen. <br> 2. System displays the next photo record in the queue. <br> 3. Repeat 1 and 2 until the queue is empty. <br> 4. Return to the original problem.|
-|Exceptions:|2. Patient cancels slideshow by pressing "back". 2.1. Go back to pre-condition.|
+|Exceptions:|2. Patient cancels slideshow by pressing a return button. <br> 2.1. Go back to pre-condition.|
 |Qualities:||
 |Constraints:||
 |Includes:||
@@ -201,7 +201,7 @@
 |Precondition:|Patient's userid must be visible.|
 |Postcondition:|System displays the contact details of the desired patient.|
 |Basic Flow:|1. User clicks on desired userid. <br> 2. System queries for the contact information of the userid. <br> 2. System displays the resulting contact details.|
-|Exceptions:||
+|Exceptions:|2. System was unable to query contact information for userid. <br> 2.1. System displays an error message informing the user why the query had failed (eg. connection was lost).|
 |Qualities:|The System should display the results within 1 seconds after the user clicked on the userid|
 |Constraints:||
 |Includes:||
@@ -268,8 +268,8 @@
 |Trigger:| User selects the geo-location of a problem.|
 |Precondition:| Patient has an existing record of with a geo-location.|
 |Postcondition:| A map is presented to the user showing the location of the record.|
-|Basic Flow:| 1. User selects a the location attached to an existing record. <br> 2. The system presents a map to the user with the record's location marked.|
-|Exceptions:| |
+|Basic Flow:| 1. User selects a location attached to an existing record. <br> 2. The system presents a map to the user with the record's location marked.|
+|Exceptions:| 2. The system was unable to load the map. <br> 2.1. The system displays an error message notifying the user why the system was unable to load the map (eg. connection was lost). |
 |Qualities:| Map will be presented to the user in less than one second. |
 |Constraints:| |
 |Includes:| |
@@ -286,7 +286,7 @@
 |Precondition:| Patient has an existing records with geo-locations.|
 |Postcondition:| A map is presented to the user showing the locations of all records|
 |Basic Flow:| 1. User presses the map button. <br> 2. The system presents a map to the user of the patient's records.|
-|Exceptions:| |
+|Exceptions:| 2. The system was unable to load the map. <br> 2.1. The system displays an error message notifying the user why the system was unable to load the map (eg. connection was lost). |
 |Qualities:| Map is presented to the user in under 2 seconds.|
 |Constraints:| |
 |Includes:| |
