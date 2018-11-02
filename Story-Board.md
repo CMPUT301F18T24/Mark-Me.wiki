@@ -1,4 +1,5 @@
 # Mark-Me Storyboard
+### [0 - Navigation Bar](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#0---Navigation-Bar-1)
 ### [1 - Login Activity](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#1---login-activity-1)
 ### [2 - Main Home Page](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#2---main-home-page-1)
 ### [3 - Settings](https://github.com/CMPUT301F18T24/Mark-Me/wiki/Story-Board#3---settings-1)
