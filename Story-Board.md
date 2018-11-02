@@ -7,6 +7,7 @@ Displays what the navigation bar (which will be visible on the bottom of the dev
 ## 1 - Login Activity
 Displays what the login/signup activity will look like:
 Storyboarding Description and Navigation:
+
 1.1	Initial Startup:
 -	This is the first page that a use will initially see when that app is first installed on the phone
 -	If the user already has a profile (whether is be Patient or Care Giver) they can filled in the required log in criteria (“Username” and “Password”), then tap “Log In”. 
