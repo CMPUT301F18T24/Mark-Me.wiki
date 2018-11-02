@@ -336,8 +336,8 @@
 |Trigger:| Patient selects button to add a new care provider|
 |Precondition:|Care provider exists.|
 |Postcondition:| Care Provider gets a new patient added to their list of patients.|
-|Basic Flow:| 1. Patient selects button to add new care provider. <br> 2. System  prompts care provider to enter a name. <br> 3. Patients enters care provider's name and confirms. <br> 4. System saves changes.|
-|Exceptions:||
+|Basic Flow:| 1. Patient selects button to add new care provider. <br> 2. System prompts Patient to enter a name. <br> 3. Patients enters care provider's name and confirms. <br> 4. System saves changes.|
+|Exceptions:|3. Patient presses cancel button. <br> 3.1. System returns to original program flow. <br> <br> 4. System discovers that the entered care provider name does not exist. <br> 4.1. System notifies user that the entered name is incorrect. <br> 4.2. Go to 2.|
 |Qualities:| System will attempt to auto-fill matches when searching for names|
 |Constraints:| 1. Patient must be assigned to care provider.|
 |Includes:| |
@@ -370,7 +370,8 @@
 |Trigger:| Care Provider presses a button to view Patient list.|
 |Precondition:||
 |Postcondition:| Care Provider is presented with a list of all Patients assigned to them.|
-|Basic Flow:| 1. Care Provider presses button to view Patient list. <br> 2. System presents Care Provider with a list of all Patients assigned to them.|
+|Basic Flow:| 1. Care Provider presses button to view Patient list. <br> 2. System queries for the care provider's assigned patients. <br> 3.presents Care Provider with a list of all Patients assigned to them.|
+|Exceptions:| 2. System receives an empty query result. <br> 2.1. System displays an empty list of patients and notifies the Care Provider that no patients are assigned to him.|
 |Qualities:| System should be able to present first 10 entries of assigned patients in under one second.|
 |Constraints:||
 |Includes:||
@@ -387,6 +388,7 @@
 |Precondition:| |
 |Postcondition:| User is presented with Problems and Records matching all keywords|
 |Basic Flow:| 1. System presents user with search box menu <br> 2. User enters keywords into the keyword section and confirms entry. <br> 3. System presents user with Problems and Records matching all keywords.|
+|Exceptions:| 2. User enters empty keyword. <br> 2.1. System queries for all potential results. <br> 2.2. Go to 3. <br> <br> 3. System was unable to query any results. <br> 3.1. System notifies user with an error message as to why query was unsuccessful (eg. connection was lost or no matching keywords).|
 |Qualities:| 1. System will return relevant information in under 2 seconds. <br> 2. System will attempt to auto-fill keywords for the user.|
 |Constraints:||
 |Includes:||
@@ -403,6 +405,7 @@
 |Precondition:||
 |Postcondition:| User is presented with Problems and Records matching all keywords and near a specified geo-location|
 |Basic Flow:| 1. User selects search button. <br> 2. System presents User with search box menu. <br> 3. User enters keywords into the keyword section and confirms entry. <br> 4. User clicks geo-location button and is prompted by the system to choose by geo-location. <br> 5. User selects geo-location on a map. <br> 6. User confirms search. <br> 7. System presents User with all Problems and Records that are near the specified geo-location.|
+|Exceptions:|4. The system was unable to prompt the user with a map (eg. unable to load map). <br> 4.1. The system notifies user of map error and cause (eg. connection was lost). <br> 4.2. The user accepts the notification. <br> 4.3. The system returns to the original program flow. <br> <br>7. System was unable to query any results. <br> 7.1. System notifies user with an error message as to why the query was unsuccessful (eg. connection was lost or no matching keywords).|
 |Qualities:| 1. System will return relevant information in under 2 seconds <br> 2. System will attempt to auto-fill keywords for the User.|
 |Constraints:||
 |Includes:||
@@ -419,6 +422,7 @@
 |Precondition:| |
 |Postcondition:| User is presented with Problems and Records that match all keywords and in a specified body-location.|
 |Basic Flow:| 1. User selects search button. <br> 2. System presents User with search box menu. <br> 3. User enters keywords into the keyword section and confirms entry. <br> 4. User clicks body-location button and is prompted by the system to choose a body-location. <br> 5. User specifies body-location. <br> 6. User confirms search. <br> 7. System presents User with all Problems and Records matching the specified keywords and are near the specified body-location|
+|Exceptions:| 3. User presses the cancel button. <br> 3.1. User returns to previous program flow. <br> <br> 7. System was unable to query any body-locations that match the keyword. <br> 7.1. System notifies user with error message <br> 7.2. User confirms error message <br> 7.3. Go to 3.|
 |Qualities:| 1. System will return relevant information in under 2 seconds <br> 2. System will attempt to auto-fill keywords for the User.|
 |Constraints:||
 |Includes:| |
