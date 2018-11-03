@@ -12,7 +12,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 2. [Care Provider](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#care-provider-1) -Rizwan
 3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) - Jose
 4. [Body Locations](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-locations) - Curtis
-5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs) 
+5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs) - Dorsa
 6. [Taking Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#taking-photographs) -Rizwan
 
 ### Semi-Critical/Medium Difficulty (Can be Started Mid-Way - November 16, 2018)
