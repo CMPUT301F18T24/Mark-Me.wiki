@@ -26,7 +26,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 ### Less-Critical/Easy Difficulty (Can be Started Closer to Deadline - November 18, 2018)
 
 12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency) - Curtis
-13. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements)
+13. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements) - Vishal
 14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption) - Dorsa
 
 ### Testing (November 19, 2018)
