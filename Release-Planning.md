@@ -17,7 +17,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 ### Semi-Critical/Medium Difficulty (Can be Started Mid-Way - November 16, 2018)
 
-7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems)
+7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems) - Jose
 8. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details) - Jose
 9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
 10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps) - Curtis
