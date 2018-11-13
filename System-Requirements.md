@@ -11,7 +11,7 @@ To make it easier to understand the system, I created a concrete representation 
 ### User Profile
 * Each patient has one user profile.
 * Each profile has a **unique user ID** (of at least 8 characters) and contact information consisting of a **email address** and a **phone number**.
-* Each patient can edit their own profile.
+* Each patient can edit the contact information on their profile.
 * The contact information corresponding to a username should be retrievable by patients or care providers. Note: This is only applicable whenever we list usernames. ie. We do not have to design an address book.
 
 ## Care Provider
