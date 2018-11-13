@@ -4,7 +4,8 @@ Activities in progress:
 * Record List - Jose
 * Signup - Vishal
 * Login - Vishal
-* Edit Contact Information - Visahl
+* Edit Contact Information - Vishal
+
 Activities done:
 * Photo taking - Rizwan
 * Body Locations - Curtis
