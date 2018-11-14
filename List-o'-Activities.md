@@ -8,6 +8,7 @@ Activities in progress:
 * Edit Contact Information - Vishal
 * Nav Bar - Dorsa (maybe)
 * Map stuff (displays the map, and maps the map) - Curtis 
+* Care providers list - Rizwan
 
 Activities done:
 * Photo taking - Rizwan
