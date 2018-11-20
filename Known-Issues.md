@@ -5,3 +5,5 @@ Here is a list of faults that still need to be fixed:
 * The application gets stuck in the LiveCameraActivity.
 * Language handler crashes after selecting the language.
 * The elastic search automatically merges duplicate entries for us. This may not be the behavior we want in the future, I will note this now and investigate it later.
+* Editing record from the map view crashes
+* Spinner (Drop down list) screws full screen view and nav bar in RecordInfoActivity
