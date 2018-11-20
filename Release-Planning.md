@@ -8,34 +8,37 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 ### Critical/Risky/Hard (Will be Started Early - November 14, 2018)
 
-1. [User Profile](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#user-profile) - Vishal
-2. [Care Provider](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#care-provider-1) -Rizwan
-3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) - Jose
-4. [Body Locations](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-locations) - Curtis
-5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs) - Dorsa
-6. [Taking Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#taking-photographs) -Rizwan
+1. [User Profile](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#user-profile) - Vishal ✓
+2. [Care Provider](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#care-provider-1) -Rizwan ✓
+4. [Body Locations](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-locations) - Curtis ✓
+6. [Taking Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#taking-photographs) -Rizwan ✓
 
 ### Semi-Critical/Medium Difficulty (Can be Started Mid-Way - November 16, 2018)
 
-7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems) - Jose
-8. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details) - Jose
-9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
-10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps) - Curtis
-11. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration) - Dorsa
+7. [Task Basics (ie. Problem basics)](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#task-basics-ie-problems) - Jose ✓
+8. [Record Details](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#record-details) - Jose ✓
+10. [Geo-locations and Maps](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#geo-location-and-maps) - Curtis ✓
+11. [Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration) - Dorsa ✓
 
 ### Less-Critical/Easy Difficulty (Can be Started Closer to Deadline - November 18, 2018)
 
 12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency) - Curtis
-13. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements) - Vishal
+13. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements) - Vishal ✓
 14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption) - Dorsa
 
 ### Testing (November 19, 2018)
 
 ## Project Part 5 (Due: December 3, 2018)
 
+### Unfinished from previous milestone - November 24, 2018
+These modules have not been fully completed and were not integrated with the system:
+3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) - Jose
+5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs) - Dorsa
+9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
+
 ### Prioritized Implementations - November 28, 2018
 
-1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency)
+1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency) ✓
 2. [Offline Behavior](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#offline-behaviour)
 3. [Search History](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w2-search-history)
 
