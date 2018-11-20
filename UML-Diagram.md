@@ -12,4 +12,10 @@ The UML classes are colour coded to organize the classes by their associations w
 |Red|UserController|
 |Uncoloured|Utilities/General|
 
-![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML200WithLabels.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg1.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg2.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg3.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg4.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg5.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg6.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg7.png)
