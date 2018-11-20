@@ -6,3 +6,4 @@ Here is a list of faults that still need to be fixed:
 * The elastic search automatically merges duplicate entries for us. This may not be the behavior we want in the future, I will note this now and investigate it later.
 * Editing record from the map view crashes
 * Spinner (Drop down list) screws full screen view and nav bar in RecordInfoActivity
+* Elastic Search only returns up to 10 results in postman. I need to do further testing to check whether this impacts JestDroid in the android applications.
