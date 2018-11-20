@@ -32,6 +32,7 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 ### Unfinished from previous milestone - November 24, 2018
 These modules have not been fully completed and were not integrated with the system:
+
 3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) - Jose
 5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs) - Dorsa
 9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
