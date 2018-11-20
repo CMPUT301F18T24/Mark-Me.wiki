@@ -8,3 +8,4 @@ Here is a list of faults that still need to be fixed:
 * Spinner (Drop down list) screws full screen view and nav bar in RecordInfoActivity
 * Elastic Search only returns up to 10 results in postman. I need to do further testing to check whether this impacts JestDroid in the android applications.
 * After you create a problem, if you click on an existing problem, the application crashes.
+* If you go into the recordinfoactivity through the map without selecting a problem, the app crashes when you take a photo.
