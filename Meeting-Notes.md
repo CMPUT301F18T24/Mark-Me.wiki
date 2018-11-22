@@ -120,3 +120,31 @@ October 31, 2018 Meeting #6
 - Good idea for people signing up for a bunch of issues.
 
 - M-V-P is OK for an implementation. We can always change it later, but we should make sure we document it.
+
+********************************************************
+November 21, 2018 Meeting #7
+3 Meeting topics: Refactoring potential, Remaining todos for last milestone, Next milestone + changes to application.
+Refactoring potential:
+* Move the problemModel out of the problemController, rename problemModel to problems, recordModel to records and create a proper "ProblemModel" which contains a list of problems and where each problem has a record.
+    * Problem & record controller are strongly coupled.
+* We need to appropriately implement observers and observable into the models and the activities that need to display data. Eg) ProblemListFragment, RecordListFragment
+* We need a better fragment API or change it back to the activities and see if we can implement it any other way. Move away from the android fragments. Create the navbar properly. Get a state diagram and come up with a solution our fragments, it would be nice to understand but not necessary.
+* Fix about page and gallery page. -> We should move away from the XML magic.
+* When passing intents or bundles, the tag should include the package name and there should be a static constant. Follow the android standard.
+* Organize file structure.
+* Fix our naming conventions.
+* Stop sending photos through intents, use the URI.
+* Move navbar to the top, we should be able to press the back button if we ever "drill" down.
+
+Team problems:
+* Observer classes need to be properly implemented.
+* Take the model, out of the controller.
+* Integration sooner and more tester.
+* We need to consider integrating earlier than we've done currently.
+
+Still need to finished:
+* Edit button to the records and problems.
+
+Changes to our design:
+* Not always a record to a body location.
+* Rename comment on record to care provider feedback, or make it more clear.
