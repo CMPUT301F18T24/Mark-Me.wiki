@@ -41,7 +41,7 @@ These modules have not been fully completed and were not integrated with the sys
 
 1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency) ✓
 2. [Offline Behavior](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#offline-behaviour)
-3. [Search History](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w2-search-history)
+3. [Search History](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w2-search-history) - Dorsa
 
 ### Less-Likely/Stretch Goals - December 1, 2018
 
