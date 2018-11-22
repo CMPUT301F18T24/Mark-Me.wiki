@@ -9,6 +9,7 @@ Here is a list of faults that still need to be fixed:
 * After you create a problem, if you click on an existing problem, the application crashes.
 * If you go into the recordinfoactivity through the map without selecting a problem, the app crashes when you take a photo.
 * If you add a record to a problem and click "No" on the prompt for entering a map location, the body view does not update.
+* The map does not update when you add a location to it from a record.
 
 Solved:
 * Clicking on the "gallery" button in the navbar crashes the application.
