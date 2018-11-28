@@ -123,3 +123,16 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 * W4: For the notifications, there should be a custom reminder per problem, that is adjustable per problem.
 * W5: Add stats to the app: How many problems have not been viewed by the care provider?
 * W6: Translate application to French.
+
+## New requirements
+### Security Tokens -> instead of passwords
+* We don't ever want to care about a password, and any security tokens needed to log in must be hidden from the user.
+* As a patient or care provider, I should be able to switch to an existing profile.
+* As a patient, share a very short code (or something Annabelle by a photo camera) to a care provider so they can add my profile
+* Similarly, as a patient, get a very short code to enable a nice device to browse as me.
+
+### Body Location Photos
+* As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
+* As a patient, I can add/remove body location photos.
+* Label body location photos. ie. Give each body location photo a name such as ArmPhoto, LegPhoto etc.
+* As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.
