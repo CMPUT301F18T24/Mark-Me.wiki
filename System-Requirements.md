@@ -136,3 +136,5 @@ Note: I interpreted the requirements here as only relevant to the problem, not t
 * As a patient, I can add/remove body location photos.
 * Label body location photos. ie. Give each body location photo a name such as ArmPhoto, LegPhoto etc.
 * As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.
+* At minimum we have the front and back body location photos -> this is our paper doll cutout that we have currently.
+* We should be able to add more body location photos that are of the whole body or a body part and we able to add markers on these other body location photos.
