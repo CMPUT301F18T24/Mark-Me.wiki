@@ -148,3 +148,10 @@ Still need to finished:
 Changes to our design:
 * Not always a record to a body location.
 * Rename comment on record to care provider feedback, or make it more clear.
+
+November 28, 2018
+List of stuff we need to have done:
+* Try to lazy load the records / problems.
+* Have templates for the overlay.
+* Refactor the data model a bit more
+* Check to see if the gallery works.
