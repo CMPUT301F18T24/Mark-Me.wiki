@@ -42,11 +42,13 @@ These modules have not been fully completed and were not integrated with the sys
 1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency) ✓
 2. [Offline Behavior](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#offline-behaviour)
 3. [Search History](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w2-search-history) - Dorsa
+7. [Security Tokens](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#security-tokens---instead-of-passwords)
 
 ### Less-Likely/Stretch Goals - December 1, 2018
 
 4. [Phone Gallery Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w3-phone-gallery-integration)
 5. [Basic Statistics](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w5-statistics)
 6. [French Language Pack](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w6-french-language-pack) - Dorsa
+8. [Correct Implementation of Body Location Photos](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-location-photos)
 
 ### Testing (December 2, 2018)
