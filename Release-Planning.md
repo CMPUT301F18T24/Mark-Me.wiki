@@ -24,7 +24,6 @@ The numbering below does not imply any kind of linear schedule and is only used 
 
 12. [Photograph Consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photograph-consistency) - Curtis
 13. [Photo Requirements](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#photo-requirements) - Vishal ✓
-14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption) - Dorsa
 
 ### Testing (November 19, 2018)
 
@@ -36,6 +35,7 @@ These modules have not been fully completed and were not integrated with the sys
 3. [Patient Assigned](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#patient-assigned) - Jose
 5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs) - Dorsa
 9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
+14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption) - Dorsa
 
 ### Prioritized Implementations - November 28, 2018
 
