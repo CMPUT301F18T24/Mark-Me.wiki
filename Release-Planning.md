@@ -36,19 +36,22 @@ These modules have not been fully completed and were not integrated with the sys
 5. [Adding Photographs](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#adding-photographs) - Dorsa
 9. [Searching](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#searching) - Vishal
 14. [Encryption](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w1-encryption) - Dorsa
+15. [Better Server (cloud) Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#server-cloud-integration) - Rizwan 
 
 ### Prioritized Implementations - November 28, 2018
 
-1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency) ✓
+1. [Update consistency](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w4-update-consistency) - Dorsa ✓
 2. [Offline Behavior](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#offline-behaviour)
 3. [Search History](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w2-search-history) - Dorsa
-7. [Security Tokens](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#security-tokens---instead-of-passwords)
+7. [Security Tokens](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#security-tokens---instead-of-passwords) - Vishal
 
 ### Less-Likely/Stretch Goals - December 1, 2018
 
 4. [Phone Gallery Integration](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w3-phone-gallery-integration)
-5. [Basic Statistics](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w5-statistics)
 6. [French Language Pack](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w6-french-language-pack) - Dorsa
 8. [Correct Implementation of Body Location Photos](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#body-location-photos)
 
 ### Testing (December 2, 2018)
+
+### Future goals
+5. [Basic Statistics](https://github.com/CMPUT301F18T24/Mark-Me/wiki/System-Requirements#w5-statistics)
