@@ -1,5 +1,4 @@
 Here is a list of faults that still need to be fixed:
-* List of problems does not show a new problem is added until you press the "add" button again. This is not reproducible on the emulators.
 * When editing a record, the record list view does not update until we exit to the problem list and navigate back to the record list. This is kinda dealt with because you always get taken back to the body view before returning to the record list. This may still break if we implement allowing the user to go back to the record list.
 * The application gets stuck in the LiveCameraActivity. This is because the image we're returning is too large for the intent to handle.
 * The elastic search automatically merges duplicate entries for us. This may not be the behavior we want in the future, I will note this now and investigate it later.
@@ -13,3 +12,4 @@ Here is a list of faults that still need to be fixed:
 
 Solved:
 * Clicking on the "gallery" button in the navbar crashes the application.
+* List of problems does not show a new problem is added until you press the "add" button again. This is not reproducible on the emulators. !! -- Not tested on an actual device, working on emulators -- !!
