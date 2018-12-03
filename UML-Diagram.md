@@ -14,6 +14,7 @@ The UML classes are colour coded to organize the classes by their associations w
 
 ## The **General List Fragment** and **Elastic Search Controller**
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg0.png)
+![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg1.png)
 ## The **User Model Related Classes**
 ![](https://github.com/CMPUT301F18T24/Mark-Me/blob/master/doc/UML/pg2.png)
 ## The **User profile related classes**
