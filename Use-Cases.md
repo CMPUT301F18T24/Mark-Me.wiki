@@ -210,7 +210,7 @@
 |Notes:|A "User" refers to either the patient or the care provider who is using the app.|
 |Open Issues:||
 
-|User Case Name:|15. PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02)|
+|User Case Name:|15. PatientAttachPhotoToRecordFromLiveCamera (US 02.06.01, 09.01.01, 09.01.02, 11.06.01)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:| Attach a photo to a problem record|
@@ -295,7 +295,7 @@
 |Notes:| |
 |Open Issues:| |
 
-|User Case Name:|20. PatientEditsProblemOrRecordOffline(US 08.01.01)|
+|User Case Name:|20. PatientEditsProblemOrRecordOffline(US 08.01.01, 11.09.01)|
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Edit existing problem while offline.|
@@ -448,7 +448,7 @@
 |Notes:|  |
 |Open Issues:|  |
 
-|User Case Name:|29. PatientSelectsBodyLocation (US 11.02.01, US 11.04.01) |
+|User Case Name:|29. PatientSelectsBodyLocation (US 11.02.01, US 11.04.01, US 11.05.01) |
 |---|---|
 |Participating Actors:| Patient|
 |Goal:| Patient references a location on their body using their body-location photos. |
@@ -465,7 +465,57 @@
 |Notes:|  |
 |Open Issues:|  |
 
-|User Case Name:|30. AppSyncsWithCloud (WF 1)|
+|User Case Name:|30. PatientLabelBodyLocationPhoto (US 11.08.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:| Patient adds a label to a body photo|
+|Trigger:|Patient is signed in and has an existing problem with a record photo|
+|Precondition:|Patient has navigated to a list of records for a specific Body Location|
+|Postcondition:| 1. System displays a record at the top of the record list <br> 2. Patient long taps the header <br> 3. Patient is prompted by the system to add a label to the image <br> 4. The user enters the label and presses Ok. <br> 5. Label is applied to the image. |
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|31. PatientCareProviderSignup (US 03.04.01, 03.05.01)|
+|---|---|
+|Participating Actors:|User|
+|Goal:| User signs up for the app|
+|Trigger:|User launches the app and clicks Sign Up|
+|Precondition:|App has just been launched, not currently signed in|
+|Postcondition:|The user creates an account and is signed in, navigates to main screen|
+|Basic Flow:|1. User clicks Sign Up button. <br> 2. User enters email, username, phone number. <br> 3. System verifies input. <br> 4. System saves settings. <br> User is logged into application and brought to main screen|
+|Exceptions:| 2. User name less than 8 characters <br> 2.1 User is prompted to fix their input <br> 3. Phone number is incorrect format <br> 3.1 User is prompted to correct their phone number input <br> 4. User email is incorrect <br> 4.1 User is prompted to correct their email input |
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|32. PatientGenerateShortCode (US 03.06.01, US 03.07.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:| Patient generates short code, which can be scanned to sign in as them|
+|Trigger:|Patient is signed in|
+|Precondition:|Patient has navigated to the Generate Code activity|
+|Postcondition:|The patient creates a short code, which can be shared to sign in as them or view their records|
+|Basic Flow:|1. User clicks Generate Code button. <br> 2. System calculates and generate a new unique short code for the user <br> 3. Short code is displayed to the Patient <br> 4. System and Patient save the short code.|
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|33. AppSyncsWithCloud (WF 1)|
 |---|---|
 |Participating Actors:|System, Cloud|
 |Goal:| System encrypts data being delivered to the cloud.|
@@ -481,7 +531,7 @@
 |Related Artifacts:||
 |Notes:||
 
-|User Case Name:|31. PatientCareProviderSearchesForProblem (WF 2)|
+|User Case Name:|34. PatientCareProviderSearchesForProblem (WF 2)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| The System displays the most 3 recent searches when performing a search operation|
@@ -499,7 +549,7 @@
 |Open Issues:||
 
 
-|User Case Name:|32. PatientAddsRecordPhotoThroughGallery (WF 3)|
+|User Case Name:|35. PatientAddsRecordPhotoThroughGallery (WF 3)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patient uploads a problem record photo from their phone gallery rather than the live camera|
@@ -516,7 +566,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|33. SystemNotifiesPatientOnProblem (WF 4)|
+|User Case Name:|36. SystemNotifiesPatientOnProblem (WF 4)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:| System notifies the patient when it is time to make an update to a problem|
@@ -533,7 +583,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|34. PatientCareProviderViewsStats (WF 5)|
+|User Case Name:|37. PatientCareProviderViewsStats (WF 5)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:|Patients views some basic statistics regarding a problem.|
@@ -550,7 +600,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|35. PatientCareProviderSelectLanguageMode (WF 6)|
+|User Case Name:|38. PatientCareProviderSelectLanguageMode (WF 6)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| The System text is translated entirely to French|
@@ -558,40 +608,6 @@
 |Precondition:||
 |Postcondition:|The system changes UI text language.|
 |Basic Flow:|1. User changes language settings. <br> 2. User confirms changes in settings. <br> 3. System changes language according to the one selected by the user. <br> 4. System saves settings.|
-|Exceptions:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|36. PatientCareProviderSignup (US 03.04.01, 03.05.01)|
-|---|---|
-|Participating Actors:|User|
-|Goal:| User signs up for the app|
-|Trigger:|User launches the app and clicks Sign Up|
-|Precondition:|App has just been launched, not currently signed in|
-|Postcondition:|The user creates an account and is signed in, navigates to main screen|
-|Basic Flow:|1. User clicks Sign Up button. <br> 2. User enters email, username, phone number. <br> 3. System verifies input. <br> 4. System saves settings. <br> User is logged into application and brought to main screen|
-|Exceptions:| 2. User name less than 8 characters <br> 2.1 User is prompted to fix their input <br> 3. Phone number is incorrect format <br> 3.1 User is prompted to correct their phone number input <br> 4. User email is incorrect <br> 4.1 User is prompted to correct their email input |
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|37. PatientGenerateShortCode (US 03.06.01, US 03.07.01)|
-|---|---|
-|Participating Actors:|Patient|
-|Goal:| Patient generates short code, which can be scanned to sign in as them|
-|Trigger:|Patient is signed in|
-|Precondition:|Patient has navigated to the Generate Code activity|
-|Postcondition:|The patient creates a short code, which can be shared to sign in as them or view their records|
-|Basic Flow:|1. User clicks Generate Code button. <br> 2. System calculates and generate a new unique short code for the user <br> 3. Short code is displayed to the Patient <br> 4. System and Patient save the short code.|
 |Exceptions:||
 |Qualities:||
 |Constraints:||
