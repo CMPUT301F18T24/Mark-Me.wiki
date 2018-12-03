@@ -19,16 +19,16 @@
 |Basic Flow:|1. System prompts patient to confirm deletion. <br> 2. Patient presses confirm. <br> 3. System removes the problem and all dependent records, body locations and notifications from storage.|
 |Exceptions:|2. Patient presses cancel <br> 2.1. Return to original program flow where the existing problem is still view-able|
 
-|User Case Name:|3. PatientEditsAProblems (US 01.03.01, US 01.01.02, US 01.01.03)|
+|User Case Name:|3. PatientEditsARecord (US 01.03.01, US 01.01.02, US 01.01.03)|
 |---|---|
 |Participating Actors:|Patient|
-|Goal:|Edit a problem.|
-|Trigger:|Patient presses the button to edit a problem.|
-|Precondition:|Patient must have at least one problem|
-|Postcondition:|Problem information is updated with the new information provided by the patient.|
-|Basic Flow:|1. The System makes the time, date and information editable. <br> 2. The Patient edits the information and presses save. <br> 3. The System updates the information in storage.|
-|Exceptions:| 2. If user enters title > 30 characters or description > 300 characters. <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
-|Constraints:| Title must be <= 30 characters, description must be <= 300 characters|
+|Goal:|Edit a record.|
+|Trigger:|Patient presses the button to edit a record.|
+|Precondition:|Patient must have at least one problem with an existing record|
+|Postcondition:|Record information is updated with the new information provided by the patient.|
+|Basic Flow:|1. The System makes the relevant information editable. <br> 2. The Patient edits the information and presses save. <br> 3. The System updates the information in storage.|
+|Exceptions:| 2. If user enters title < 8 characters <br> 2.1 System displays a corresponding error. <br> 2.2 System returns to step 2. |
+|Constraints:| Title must be >= 8 characters|
 
 |User Case Name:|4. PatientViewsListOfProblems (US 01.02.01)|
 |---|---|
