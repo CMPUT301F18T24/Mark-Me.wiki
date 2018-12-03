@@ -515,23 +515,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|33. AppSyncsWithCloud (WF 1)|
-|---|---|
-|Participating Actors:|System, Cloud|
-|Goal:| System encrypts data being delivered to the cloud.|
-|Trigger:|System detects that a sync is possible.|
-|Precondition:|New content is available to sync into the cloud|
-|Postcondition:|New content exists in the cloud in a encrypted format.|
-|Basic Flow:|1. System detects that new content is available to sync. <br> 2. System encrypts new content. <br> 3. System delivers encrypted content to the cloud. <br> 4. Cloud receives encrypted content.|
-|Exceptions:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-
-|User Case Name:|34. PatientCareProviderSearchesForProblem (WF 2)|
+|User Case Name:|33. PatientCareProviderSearchesForProblem (WF 2)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| The System displays the most 3 recent searches when performing a search operation|
@@ -548,25 +532,7 @@
 |Notes:||
 |Open Issues:||
 
-
-|User Case Name:|35. PatientAddsRecordPhotoThroughGallery (WF 3)|
-|---|---|
-|Participating Actors:|Patient|
-|Goal:|Patient uploads a problem record photo from their phone gallery rather than the live camera|
-|Trigger:|Patient presses the "upload from gallery" button|
-|Precondition:|Patient has a photo in their gallery. Patient is currently viewing "add photo" menu.|
-|Postcondition:||
-|Basic Flow:|1. Patient presses the "upload from gallery" button. <br> 2. System prompts user to select the desired photo from the gallery. <br> 3. System displays a browser for selecting a photo from gallery. <br> 4. User selects the desired photo from the gallery. <br> 4. System updates the record with the new photo.|
-|Exceptions:|4. User cancels uploading photo <br> 4.1. System returns to the precondition state. |
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|36. SystemNotifiesPatientOnProblem (WF 4)|
+|User Case Name:|34. SystemNotifiesPatientOnProblem (WF 4)|
 |---|---|
 |Participating Actors:|Patient|
 |Goal:| System notifies the patient when it is time to make an update to a problem|
@@ -583,24 +549,7 @@
 |Notes:||
 |Open Issues:||
 
-|User Case Name:|37. PatientCareProviderViewsStats (WF 5)|
-|---|---|
-|Participating Actors:|Patient|
-|Goal:|Patients views some basic statistics regarding a problem.|
-|Trigger:|Patient presses the "View Statistics" button.|
-|Precondition:||
-|Postcondition:|System displays the statistics of a problem.|
-|Basic Flow:|1. Patient presses the "View Statistic" button <br> 2. System calculates and displays the number of records that were not reviewed by the care provider.|
-|Exceptions:||
-|Qualities:||
-|Constraints:||
-|Includes:||
-|Extends:||
-|Related Artifacts:||
-|Notes:||
-|Open Issues:||
-
-|User Case Name:|38. PatientCareProviderSelectLanguageMode (WF 6)|
+|User Case Name:|35. PatientCareProviderSelectLanguageMode (WF 6)|
 |---|---|
 |Participating Actors:|Patient, Care Provider|
 |Goal:| The System text is translated entirely to French|
