@@ -566,3 +566,37 @@
 |Related Artifacts:||
 |Notes:||
 |Open Issues:||
+
+|User Case Name:|36. PatientCareProviderSignup (US 03.04.01, 03.05.01)|
+|---|---|
+|Participating Actors:|User|
+|Goal:| User signs up for the app|
+|Trigger:|User launches the app and clicks Sign Up|
+|Precondition:|App has just been launched, not currently signed in|
+|Postcondition:|The user creates an account and is signed in, navigates to main screen|
+|Basic Flow:|1. User clicks Sign Up button. <br> 2. User enters email, username, phone number. <br> 3. System verifies input. <br> 4. System saves settings. <br> User is logged into application and brought to main screen|
+|Exceptions:| 2. User name less than 8 characters <br> 2.1 User is prompted to fix their input <br> 3. Phone number is incorrect format <br> 3.1 User is prompted to correct their phone number input <br> 4. User email is incorrect <br> 4.1 User is prompted to correct their email input |
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
+
+|User Case Name:|37. PatientGenerateShortCode (US 03.06.01, US 03.07.01)|
+|---|---|
+|Participating Actors:|Patient|
+|Goal:| Patient generates short code, which can be scanned to sign in as them|
+|Trigger:|Patient is signed in|
+|Precondition:|Patient has navigated to the Generate Code activity|
+|Postcondition:|The patient creates a short code, which can be shared to sign in as them or view their records|
+|Basic Flow:|1. User clicks Generate Code button. <br> 2. System calculates and generate a new unique short code for the user <br> 3. Short code is displayed to the Patient <br> 4. System and Patient save the short code.|
+|Exceptions:||
+|Qualities:||
+|Constraints:||
+|Includes:||
+|Extends:||
+|Related Artifacts:||
+|Notes:||
+|Open Issues:||
